@@ -481,7 +481,7 @@
 "ajm" = (/obj/machinery/light{icon_state = "tube1"; dir = 4},/turf/simulated/floor/wood,/area/crew_quarters/heads/hop)
 "ajn" = (/obj/machinery/access_button{command = "cycle_exterior"; frequency = 1449; master_tag = "bridge_access_console"; name = "Bridge External Airlock Access Button"; pixel_x = 21; pixel_y = -32; req_access_txt = "13"},/turf/space,/area)
 "ajo" = (/obj/machinery/door/airlock/external{autoclose = 0; frequency = 1449; id_tag = "bridge_airlock_door_ext"; name = "External Bridge Airlock"},/obj/machinery/door/firedoor{layer = 2.69; req_one_access = null},/turf/simulated/floor/plating,/area/luna/maintenance/apmaint4)
-"ajp" = (/obj/machinery/embedded_controller/radio/airlock_controller{airpump_tag = "bridge_airlock_pump"; exterior_door_tag = "bridge_airlock_door_ext"; frequency = 1449; id_tag = "bridge_access_console"; interior_door_tag = "bridge_airlock_door_int"; name = "Bridge Airlock Console"; pixel_x = 0; pixel_y = -25; req_access_txt = "0"; sensor_tag = "bridge_airlock_sensor"},/obj/machinery/airlock_sensor{id_tag = "bridge_airlock_sensor"; name = "Bridge Airlock Sensor"; pixel_x = -10; pixel_y = -25},/obj/machinery/atmospherics/unary/vent_pump/high_volume{dir = 1; frequency = 1449; id_tag = "bridge_airlock_pump"; internal_pressure_bound = 10000; name = "Bridge Airlock Pump"},/obj/machinery/light/small{dir = 1},/turf/simulated/floor/plating,/area/luna/maintenance/apmaint4)
+"ajp" = (/obj/machinery/embedded_controller/radio/airlock{airpump_tag = "bridge_airlock_pump"; exterior_door_tag = "bridge_airlock_door_ext"; frequency = 1449; id_tag = "bridge_access_console"; interior_door_tag = "bridge_airlock_door_int"; name = "Bridge Airlock Console"; pixel_x = 0; pixel_y = -25; req_access_txt = "0"; sensor_tag = "bridge_airlock_sensor"},/obj/machinery/airlock_sensor{id_tag = "bridge_airlock_sensor"; name = "Bridge Airlock Sensor"; pixel_x = -10; pixel_y = -25},/obj/machinery/atmospherics/unary/vent_pump/high_volume{dir = 1; frequency = 1449; id_tag = "bridge_airlock_pump"; internal_pressure_bound = 10000; name = "Bridge Airlock Pump"},/obj/machinery/light/small{dir = 1},/turf/simulated/floor/plating,/area/luna/maintenance/apmaint4)
 "ajq" = (/obj/machinery/door/airlock/external{frequency = 1449; icon_state = "door_locked"; id_tag = "bridge_airlock_door_int"; locked = 1; name = "External Airlock"; req_access = null; req_access_txt = "10;13"},/obj/machinery/door/firedoor{layer = 2.69; req_one_access = null},/turf/simulated/floor/plating,/area/luna/maintenance/apmaint4)
 "ajr" = (/obj/machinery/atmospherics/pipe/simple/supply/hidden,/obj/machinery/access_button{command = "cycle_interior"; frequency = 1449; master_tag = "bridge_access_console"; name = "Bridge Internal Airlock Access Button"; pixel_x = 0; pixel_y = 21; req_access_txt = "13"},/obj/structure/cable{d1 = 2; d2 = 4; icon_state = "2-4"},/turf/simulated/floor/plating{icon_state = "warnplate"; dir = 8},/area/luna/maintenance/apmaint4)
 "ajs" = (/obj/machinery/atmospherics/pipe/manifold{pipe_color = "blue"; dir = 8; icon_state = "manifold-b-f"; initialize_directions = 11; level = 1; name = "pipe manifold"},/obj/structure/cable{d1 = 1; d2 = 8; icon_state = "1-8"},/obj/machinery/camera/autoname{dir = 8},/turf/simulated/floor/plating,/area/luna/maintenance/apmaint4)
@@ -1014,7 +1014,7 @@
 "atz" = (/obj/structure/table,/obj/item/weapon/anobattery{pixel_x = -6; pixel_y = 2},/obj/item/weapon/anobattery{pixel_x = -2; pixel_y = -2},/obj/item/weapon/anobattery{pixel_x = 2; pixel_y = 2},/obj/item/weapon/anobattery{pixel_x = 6; pixel_y = 6},/turf/simulated/floor{icon_state = "white"},/area/research_outpost/anomaly)
 "atA" = (/obj/machinery/light{icon_state = "tube1"; dir = 4},/obj/machinery/camera/autoname{dir = 8},/turf/simulated/floor{icon_state = "white"},/area/research_outpost/anomaly)
 "atB" = (/obj/machinery/light{icon_state = "tube1"; dir = 8},/turf/simulated/floor{dir = 1; icon_state = "warning"; tag = "icon-caution_east"},/area/engine/electrical_storage)
-"atC" = (/obj/machinery/embedded_controller/radio/airlock_controller{airpump_tag = "eng_airlock_pump"; exterior_door_tag = "eng_airlock_door_ext"; frequency = 1379; id_tag = "eng_access_console"; interior_door_tag = "eng_airlock_door_int"; name = "Engineering Airlock Console"; pixel_x = 25; pixel_y = 0; req_access_txt = "0"; sensor_tag = "bridge_airlock_sensor"},/obj/machinery/atmospherics/unary/vent_pump{dir = 4; frequency = 1379; id_tag = "eng_airlock_pump"; internal_pressure_bound = 10000; name = "Engineering Airlock Pump"},/turf/simulated/floor{dir = 1; icon_state = "warning"; tag = "icon-caution_east"},/area/engine/electrical_storage)
+"atC" = (/obj/machinery/embedded_controller/radio/airlock{airpump_tag = "eng_airlock_pump"; exterior_door_tag = "eng_airlock_door_ext"; frequency = 1379; id_tag = "eng_access_console"; interior_door_tag = "eng_airlock_door_int"; name = "Engineering Airlock Console"; pixel_x = 25; pixel_y = 0; req_access_txt = "0"; sensor_tag = "bridge_airlock_sensor"},/obj/machinery/atmospherics/unary/vent_pump{dir = 4; frequency = 1379; id_tag = "eng_airlock_pump"; internal_pressure_bound = 10000; name = "Engineering Airlock Pump"},/turf/simulated/floor{dir = 1; icon_state = "warning"; tag = "icon-caution_east"},/area/engine/electrical_storage)
 "atD" = (/obj/machinery/atmospherics/pipe/simple{dir = 4},/turf/simulated/wall/r_wall,/area/engine/electrical_storage)
 "atE" = (/obj/machinery/atmospherics/pipe/tank/air{dir = 8},/obj/structure/cable{d1 = 1; d2 = 2; icon_state = "1-2"},/turf/simulated/floor/plating,/area/luna/maintenance/port3)
 "atF" = (/obj/machinery/light/small{dir = 1},/obj/multiz/ladder,/turf/simulated/floor/plating,/area/luna/maintenance/port3)
@@ -1032,7 +1032,7 @@
 "atR" = (/obj/structure/table,/obj/item/weapon/circuitboard/air_management,/obj/item/device/megaphone,/turf/simulated/floor,/area/crew_quarters/heads/chief)
 "atS" = (/obj/structure/table,/obj/machinery/atmospherics/unary/vent_scrubber{dir = 1; on = 1},/obj/structure/cable{d1 = 1; d2 = 2; icon_state = "1-2"},/obj/item/weapon/folder/yellow,/obj/item/weapon/hand_labeler,/turf/simulated/floor,/area/crew_quarters/heads/chief)
 "atT" = (/obj/structure/table,/obj/machinery/cell_charger,/obj/item/weapon/cell/high,/turf/simulated/floor,/area/crew_quarters/heads/chief)
-"atU" = (/obj/structure/table,/obj/item/clothing/mask/cigarette/cigar/havana{name = "Premium Havanian Cigar"},/obj/item/weapon/cable_coil,/turf/simulated/floor,/area/crew_quarters/heads/chief)
+"atU" = (/obj/structure/table,/obj/item/clothing/mask/cigarette/cigar/havana{name = "Premium Havanian Cigar"},/obj/item/stack/cable_coil,/turf/simulated/floor,/area/crew_quarters/heads/chief)
 "atV" = (/obj/structure/grille,/obj/structure/window/reinforced{dir = 4},/obj/structure/window/reinforced{dir = 8},/obj/structure/window/reinforced{dir = 1},/obj/structure/sign/signnew/flammables,/turf/simulated/floor/plating,/area/crew_quarters/heads/chief)
 "atW" = (/obj/machinery/atmospherics/unary/vent_scrubber{dir = 1; on = 1},/turf/simulated/floor/plating{icon_state = "warnplate"; dir = 8},/area/engine/engine_monitoring)
 "atX" = (/obj/structure/grille,/turf/simulated/floor/plating,/area/engine/engine_monitoring)
@@ -1771,7 +1771,7 @@
 "aIc" = (/obj/structure/table/woodentable,/obj/item/device/taperecorder{pixel_x = 0; pixel_y = 0},/obj/item/device/flashlight/lamp/green{on = 0; pixel_x = -3; pixel_y = 8},/obj/machinery/atmospherics/unary/vent_pump/on{tag = "icon-out (WEST)"; icon_state = "out"; dir = 8},/turf/simulated/floor/carpet,/area/security/detectives_office)
 "aId" = (/obj/structure/table/woodentable,/obj/item/weapon/handcuffs,/obj/item/device/flash,/obj/item/clothing/glasses/sunglasses,/turf/simulated/floor/carpet,/area/security/detectives_office)
 "aIe" = (/obj/machinery/alarm{dir = 8; icon_state = "alarm0"; pixel_x = 24},/turf/simulated/floor{icon_state = "grimy"},/area/security/detectives_office)
-"aIf" = (/obj/multiz/stairs/enter,/turf/simulated/floor,/area/security/brig)
+"aIf" = (/obj/multiz/stairs/enter/bottom,/turf/simulated/floor,/area/security/brig)
 "aIg" = (/obj/structure/cable{d1 = 1; d2 = 2; icon_state = "1-2"},/obj/machinery/atmospherics/pipe/simple/scrubbers/hidden,/obj/machinery/camera/autoname{dir = 4},/turf/simulated/floor{icon_state = "redcorner"; dir = 1},/area/security/brig)
 "aIh" = (/obj/structure/grille,/obj/structure/window/reinforced{dir = 4},/obj/structure/window/reinforced,/obj/structure/window/reinforced{dir = 8},/obj/structure/cable{d1 = 1; d2 = 2; icon_state = "1-2"},/turf/simulated/floor/plating,/area/luna/maintenance/apmaint3)
 "aIi" = (/obj/machinery/atmospherics/pipe/simple/supply/hidden,/obj/machinery/light/small,/obj/structure/cable{d1 = 1; d2 = 2; icon_state = "1-2"},/turf/simulated/floor,/area/luna/maintenance/apmaint3)
@@ -1822,7 +1822,7 @@
 "aJb" = (/obj/machinery/flasher{id = "Cell 2"; pixel_x = 28; pixel_y = 0},/turf/simulated/floor{icon_state = "redcorner"; dir = 4},/area/security/brig)
 "aJc" = (/obj/structure/stool/bed,/obj/machinery/light{dir = 1},/obj/item/device/radio/intercom/north,/turf/simulated/floor{icon_state = "red"; dir = 1},/area/security/brig)
 "aJd" = (/obj/structure/grille,/obj/structure/window/reinforced{dir = 1},/obj/structure/window/reinforced{dir = 8},/obj/structure/window/reinforced{dir = 4},/obj/structure/cable{d2 = 2; icon_state = "0-2"; pixel_y = 1},/turf/simulated/floor/plating,/area/security/brig)
-"aJe" = (/obj/structure/table/reinforced,/obj/item/bodybag/cryobag,/obj/item/weapon/storage/firstaid/regular{pixel_x = 3; pixel_y = 3},/obj/item/weapon/reagent_containers/syringe/inaprovaline{pixel_x = 1; pixel_y = 6},/obj/item/weapon/reagent_containers/syringe/inaprovaline{pixel_x = 1; pixel_y = 6},/obj/item/weapon/reagent_containers/syringe/inaprovaline{pixel_x = 1; pixel_y = 6},/obj/item/device/healthanalyzer{pixel_y = 2},/turf/simulated/floor{icon_state = "red"; dir = 9},/area/security/brig)
+"aJe" = (/obj/structure/table/reinforced,/obj/item/bodybag/cryobag,/obj/item/weapon/storage/firstaid/regular{pixel_x = 3; pixel_y = 3},/obj/item/weapon/storage/box/injectors{pixel_x = 1; pixel_y = 6},/obj/item/weapon/storage/box/injectors{pixel_x = 1; pixel_y = 6},/obj/item/weapon/storage/box/injectors{pixel_x = 1; pixel_y = 6},/obj/item/device/healthanalyzer{pixel_y = 2},/turf/simulated/floor{icon_state = "red"; dir = 9},/area/security/brig)
 "aJf" = (/obj/machinery/camera/autoname,/obj/structure/closet/wardrobe/orange,/turf/simulated/floor{icon_state = "red"; dir = 5},/area/security/brig)
 "aJg" = (/obj/structure/stool/bed,/obj/item/device/radio/intercom/north,/obj/machinery/light{dir = 1},/turf/simulated/floor{icon_state = "red"; dir = 1},/area/security/brig)
 "aJh" = (/obj/machinery/flasher{id = "Cell 2"; pass_flags = 0; pixel_x = 0; pixel_y = 26},/turf/simulated/floor{icon_state = "redcorner"; dir = 1},/area/security/brig)
@@ -2461,7 +2461,7 @@
 "aVq" = (/obj/structure/table,/obj/item/weapon/storage/box/donkpockets{pixel_x = 3; pixel_y = 3},/turf/simulated/floor{tag = "icon-cafeteria"; icon_state = "cafeteria"},/area/crew_quarters/kitchen)
 "aVr" = (/obj/structure/table,/obj/machinery/atmospherics/pipe/simple/supply/hidden,/obj/structure/disposalpipe/segment,/obj/structure/cable{d1 = 2; d2 = 4; icon_state = "2-4"},/turf/simulated/floor{tag = "icon-cafeteria"; icon_state = "cafeteria"},/area/crew_quarters/kitchen)
 "aVs" = (/obj/structure/table,/obj/structure/cable{d1 = 4; d2 = 8; icon_state = "4-8"; pixel_x = 0},/turf/simulated/floor{tag = "icon-cafeteria"; icon_state = "cafeteria"},/area/crew_quarters/kitchen)
-"aVt" = (/obj/structure/table,/obj/structure/cable{d1 = 4; d2 = 8; icon_state = "4-8"; pixel_x = 0},/obj/item/weapon/book/manual/chef_recipes,/obj/item/weapon/packageWrap,/turf/simulated/floor{tag = "icon-cafeteria"; icon_state = "cafeteria"},/area/crew_quarters/kitchen)
+"aVt" = (/obj/structure/table,/obj/structure/cable{d1 = 4; d2 = 8; icon_state = "4-8"; pixel_x = 0},/obj/item/weapon/book/manual/chef_recipes,/obj/item/stack/packageWrap,/turf/simulated/floor{tag = "icon-cafeteria"; icon_state = "cafeteria"},/area/crew_quarters/kitchen)
 "aVu" = (/obj/structure/cable{d1 = 4; d2 = 8; icon_state = "4-8"; pixel_x = 0},/turf/simulated/floor{tag = "icon-cafeteria"; icon_state = "cafeteria"},/area/crew_quarters/kitchen)
 "aVv" = (/obj/structure/cable{d1 = 4; d2 = 8; icon_state = "4-8"; pixel_x = 0},/obj/machinery/door/airlock{name = "Kitchen"; req_access_txt = "28"},/turf/simulated/floor,/area/crew_quarters/kitchen)
 "aVw" = (/obj/machinery/atmospherics/pipe/simple/supply/hidden,/obj/structure/cable{d1 = 4; d2 = 8; icon_state = "4-8"; pixel_x = 0},/turf/simulated/floor{tag = "icon-neutral (WEST)"; icon_state = "neutral"; dir = 8},/area/luna/hallway/primary/fore)
@@ -2601,7 +2601,7 @@
 "aYa" = (/obj/machinery/chem_master/condimaster,/obj/item/weapon/reagent_containers/glass/beaker/large,/obj/machinery/light/small{dir = 1},/turf/simulated/floor{tag = "icon-freezerfloor"; icon_state = "freezerfloor"},/area/crew_quarters/kitchen)
 "aYb" = (/obj/machinery/alarm{dir = 4; icon_state = "alarm0"; pixel_x = -22},/turf/simulated/floor{tag = "icon-neutral (WEST)"; icon_state = "neutral"; dir = 8},/area/luna/hallway/primary/fore)
 "aYc" = (/obj/structure/window/reinforced{dir = 8},/obj/structure/window/reinforced{dir = 1},/obj/structure/window/reinforced{dir = 4},/obj/structure/grille,/obj/structure/window/reinforced,/turf/simulated/floor/plating,/area/storage/emergency2{name = "Emergency Storage B"})
-"aYd" = (/obj/structure/table,/obj/item/device/radio,/obj/item/device/radio,/obj/item/weapon/cable_coil,/turf/simulated/floor,/area/storage/emergency2{name = "Emergency Storage B"})
+"aYd" = (/obj/structure/table,/obj/item/device/radio,/obj/item/device/radio,/obj/item/stack/cable_coil,/turf/simulated/floor,/area/storage/emergency2{name = "Emergency Storage B"})
 "aYe" = (/obj/machinery/portable_atmospherics/powered/scrubber,/turf/simulated/floor,/area/storage/emergency2{name = "Emergency Storage B"})
 "aYf" = (/obj/machinery/atmospherics/unary/vent_scrubber{on = 1},/obj/machinery/portable_atmospherics/powered/scrubber,/turf/simulated/floor,/area/storage/emergency2{name = "Emergency Storage B"})
 "aYg" = (/obj/machinery/portable_atmospherics/pump,/turf/simulated/floor,/area/storage/emergency2{name = "Emergency Storage B"})
@@ -2809,7 +2809,7 @@
 "bca" = (/obj/structure/rack,/obj/item/clothing/under/kilt,/obj/item/clothing/head/flatcap,/turf/simulated/floor/wood,/area/crew_quarters/theatre)
 "bcb" = (/obj/structure/rack,/obj/structure/disposalpipe/segment,/obj/item/weapon/reagent_containers/spray/waterflower,/obj/item/weapon/storage/fancy/crayons,/obj/item/weapon/storage/fancy/crayons,/obj/item/clothing/head/kitty,/obj/item/clothing/head/rabbitears,/obj/item/clothing/head/ushanka,/obj/item/clothing/head/redcoat,/obj/machinery/light{icon_state = "tube1"; dir = 4},/obj/machinery/camera/autoname{dir = 8},/turf/simulated/floor/wood,/area/crew_quarters/theatre)
 "bcc" = (/obj/structure/cable{d1 = 1; d2 = 2; icon_state = "1-2"},/obj/effect/landmark/start{name = "Unassigned"},/turf/simulated/floor,/area/storage/tools{name = "Tool Storage"})
-"bcd" = (/obj/structure/table,/obj/item/weapon/cable_coil,/obj/item/weapon/cable_coil,/obj/item/weapon/cable_coil,/obj/item/weapon/cable_coil,/obj/item/weapon/coin/iron,/turf/simulated/floor,/area/storage/tools{name = "Tool Storage"})
+"bcd" = (/obj/structure/table,/obj/item/stack/cable_coil,/obj/item/stack/cable_coil,/obj/item/stack/cable_coil,/obj/item/stack/cable_coil,/obj/item/weapon/coin/iron,/turf/simulated/floor,/area/storage/tools{name = "Tool Storage"})
 "bce" = (/obj/structure/table,/obj/item/weapon/storage/toolbox/emergency,/turf/simulated/floor,/area/storage/tools{name = "Tool Storage"})
 "bcf" = (/obj/structure/reagent_dispensers/watertank,/turf/simulated/floor,/area/storage/tools{name = "Tool Storage"})
 "bcg" = (/obj/item/device/radio/intercom/east,/turf/simulated/floor,/area/luna/hallway/primary/forestarboard)
@@ -3186,7 +3186,7 @@
 "bjn" = (/turf/simulated/floor{dir = 8; icon_state = "warnwhite"; tag = "icon-caution_east"},/area/medical/virology)
 "bjo" = (/obj/structure/table,/obj/item/weapon/virusdish/random{pixel_x = -8; pixel_y = -5},/obj/item/weapon/virusdish/random{pixel_x = -2; pixel_y = 10},/obj/item/weapon/virusdish/random,/obj/item/weapon/storage/lockbox/vials,/turf/simulated/floor{icon_state = "white"},/area/medical/virology)
 "bjp" = (/obj/structure/table,/obj/item/weapon/storage/firstaid/regular{pixel_x = 1; pixel_y = 2},/obj/item/device/healthanalyzer,/obj/structure/cable{d1 = 1; d2 = 2; icon_state = "1-2"},/turf/simulated/floor{icon_state = "white"},/area/medical/virology)
-"bjq" = (/obj/structure/table,/obj/item/weapon/storage/box/beakers{pixel_x = -1; pixel_y = -1; pixel_x = 2; pixel_y = 2},/obj/item/weapon/storage/box/syringes,/turf/simulated/floor{icon_state = "white"},/area/medical/virology)
+"bjq" = (/obj/structure/table,/obj/item/weapon/storage/box/beakers{pixel_x = 2; pixel_y = 2},/obj/item/weapon/storage/box/syringes,/turf/simulated/floor{icon_state = "white"},/area/medical/virology)
 "bjr" = (/obj/structure/table,/obj/item/weapon/storage/fancy/vials,/turf/simulated/floor{icon_state = "white"},/area/medical/virology)
 "bjs" = (/obj/machinery/alarm{dir = 8; icon_state = "alarm0"; pixel_x = 24},/turf/simulated/floor{icon_state = "white"},/area/medical/virology)
 "bjt" = (/obj/structure/grille,/obj/structure/window/reinforced{dir = 1},/obj/structure/window/reinforced{dir = 8},/obj/machinery/door/firedoor{layer = 2.91; name = "\improper Window Shutter"; req_one_access = null},/turf/simulated/floor/plating,/area/luna/hallway/primary/port)
@@ -3321,7 +3321,7 @@
 "blS" = (/obj/machinery/atmospherics/pipe/simple/supply/hidden{dir = 9},/obj/structure/disposalpipe/junction{tag = "icon-pipe-j2 (NORTH)"; icon_state = "pipe-j2"; dir = 1},/turf/simulated/wall,/area/luna/maintenance/fsmaint2)
 "blT" = (/obj/structure/closet/l3closet/virology,/obj/item/device/radio/intercom{dir = 8; name = "Station Intercom (General)"; pixel_x = -28},/turf/simulated/floor{dir = 10; icon_state = "warnwhite"},/area/medical/virology)
 "blU" = (/obj/structure/closet/l3closet/virology,/turf/simulated/floor{dir = 6; icon_state = "warnwhite"},/area/medical/virology)
-"blV" = (/obj/machinery/embedded_controller/radio/access_controller{exterior_door_tag = "virology_airlock_exterior"; id_tag = "virology_airlock_control"; interior_door_tag = "virology_airlock_interior"; name = "Virology Access Console"; pixel_x = -22; pixel_y = 8},/obj/machinery/light,/turf/simulated/floor{dir = 4; icon_state = "warnwhitecorner"},/area/medical/virology)
+"blV" = (/obj/machinery/embedded_controller/radio{exterior_door_tag = "virology_airlock_exterior"; id_tag = "virology_airlock_control"; interior_door_tag = "virology_airlock_interior"; name = "Virology Access Console"; pixel_x = -22; pixel_y = 8},/obj/machinery/light,/turf/simulated/floor{dir = 4; icon_state = "warnwhitecorner"},/area/medical/virology)
 "blW" = (/obj/structure/stool/bed,/obj/item/weapon/bedsheet/green,/obj/machinery/light/small,/turf/simulated/floor{icon_state = "white"},/area/medical/virology)
 "blX" = (/obj/structure/grille,/obj/structure/window/reinforced{dir = 4},/obj/structure/window/reinforced{dir = 8},/obj/machinery/door/firedoor{layer = 2.91; name = "\improper Window Shutter"; req_one_access = null},/turf/simulated/floor/plating,/area/luna/hallway/primary/port)
 "blY" = (/obj/effect/decal/cleanable/cobweb,/turf/simulated/floor/plating,/area/luna/maintenance/port2)
@@ -3487,9 +3487,9 @@
 "bpc" = (/obj/machinery/atmospherics/pipe/simple/scrubbers/hidden{dir = 4},/turf/simulated/wall,/area/medical/sleeper)
 "bpd" = (/obj/machinery/atmospherics/unary/vent_scrubber{dir = 8; on = 1},/obj/structure/stool/bed/roller,/turf/simulated/floor{icon_state = "white"},/area/medical/sleeper)
 "bpe" = (/obj/machinery/atmospherics/pipe/simple{icon_state = "intact"; level = 2},/turf/simulated/floor{icon_state = "white"},/area/medical/sleeper)
-"bpf" = (/obj/machinery/atmospherics/unary/vent_pump/on{tag = "icon-out (EAST)"; icon_state = "out"; dir = 4},/obj/structure/table,/obj/item/weapon/reagent_containers/glass/beaker/cryoxadone{pixel_x = 1},/obj/item/weapon/reagent_containers/glass/beaker/cryoxadone{pixel_x = 0; pixel_y = 5},/obj/item/weapon/reagent_containers/spray/cleaner,/obj/item/weapon/reagent_containers/glass/bottle/antitoxin{pixel_x = 4; pixel_y = 4},/turf/simulated/floor{icon_state = "white"},/area/medical/sleeper)
+"bpf" = (/obj/machinery/atmospherics/unary/vent_pump/on{tag = "icon-out (EAST)"; icon_state = "out"; dir = 4},/obj/structure/table,/obj/item/weapon/reagent_containers/glass/beaker/cryoxadone{pixel_x = 1},/obj/item/weapon/reagent_containers/glass/beaker/cryoxadone{pixel_x = 0; pixel_y = 5},/obj/item/weapon/reagent_containers/spray/cleaner,/obj/item/weapon/reagent_containers/glass/bottle/robot/antitoxin{pixel_x = 4; pixel_y = 4},/turf/simulated/floor{icon_state = "white"},/area/medical/sleeper)
 "bpg" = (/obj/machinery/atmospherics/pipe/simple/supply/hidden{dir = 9},/turf/simulated/wall,/area/medical/sleeper)
-"bph" = (/obj/structure/table,/obj/item/weapon/packageWrap,/turf/simulated/floor{icon_state = "white"},/area/medical/genetics)
+"bph" = (/obj/structure/table,/obj/item/stack/packageWrap,/turf/simulated/floor{icon_state = "white"},/area/medical/genetics)
 "bpi" = (/obj/structure/table,/obj/item/weapon/storage/firstaid/toxin,/turf/simulated/floor{icon_state = "white"},/area/medical/genetics)
 "bpj" = (/turf/simulated/floor{tag = "icon-warnwhite"; icon_state = "warnwhite"; dir = 2},/area/medical/genetics)
 "bpk" = (/obj/machinery/atmospherics/pipe/simple/scrubbers/hidden,/obj/machinery/status_display{pixel_x = -32},/turf/simulated/floor,/area/luna/hallway/primary/port)
@@ -3502,7 +3502,7 @@
 "bpr" = (/obj/machinery/atmospherics/pipe/simple/scrubbers/hidden,/obj/structure/table,/obj/item/weapon/paper_bin,/obj/item/weapon/pen,/turf/simulated/floor,/area/medical/robotics)
 "bps" = (/obj/machinery/door/firedoor{layer = 2.69; req_one_access = null},/obj/structure/cable{d1 = 4; d2 = 8; icon_state = "4-8"; pixel_x = 0},/obj/machinery/door/airlock/glass_research{icon = 'icons/obj/doors/Doorresearch.dmi'; name = "Robotics Backroom"; opacity = 1; req_access_txt = "29"},/turf/simulated/floor,/area/medical/robotics)
 "bpt" = (/obj/structure/cable{d1 = 1; d2 = 2; icon_state = "1-2"},/obj/structure/cable{d1 = 1; d2 = 8; icon_state = "1-8"},/turf/simulated/floor,/area/medical/robotics)
-"bpu" = (/obj/structure/table,/obj/item/device/assembly/prox_sensor,/obj/item/device/assembly/prox_sensor,/obj/item/device/assembly/prox_sensor,/obj/item/device/assembly/prox_sensor,/obj/item/device/assembly/signaler,/obj/item/device/assembly/signaler,/obj/item/weapon/cable_coil,/obj/item/weapon/cable_coil,/turf/simulated/floor,/area/medical/robotics)
+"bpu" = (/obj/structure/table,/obj/item/device/assembly/prox_sensor,/obj/item/device/assembly/prox_sensor,/obj/item/device/assembly/prox_sensor,/obj/item/device/assembly/prox_sensor,/obj/item/device/assembly/signaler,/obj/item/device/assembly/signaler,/obj/item/stack/cable_coil,/obj/item/stack/cable_coil,/turf/simulated/floor,/area/medical/robotics)
 "bpv" = (/obj/structure/table,/obj/item/device/healthanalyzer,/obj/item/device/healthanalyzer,/obj/item/device/multitool,/obj/item/device/multitool,/turf/simulated/floor,/area/medical/robotics)
 "bpw" = (/obj/machinery/atmospherics/pipe/manifold{pipe_color = "blue"; dir = 8; icon_state = "manifold-b-f"; initialize_directions = 11; level = 1; name = "pipe manifold"},/turf/simulated/floor,/area/medical/robotics)
 "bpx" = (/obj/machinery/atmospherics/pipe/simple/supply/hidden{dir = 4},/obj/structure/table,/obj/item/weapon/weldingtool,/obj/item/clothing/head/welding,/obj/item/weapon/storage/belt/utility/full,/obj/item/weapon/storage/belt/utility/full,/turf/simulated/floor,/area/medical/robotics)
@@ -3706,7 +3706,7 @@
 "btn" = (/obj/machinery/power/apc{cell_type = 5000; dir = 4; name = "East APC"; pixel_x = 24; pixel_y = 0},/obj/structure/cable{d2 = 8; icon_state = "0-8"},/obj/machinery/computer/med_data,/turf/simulated/floor{icon_state = "white"},/area/medical/medbay)
 "bto" = (/obj/machinery/door/firedoor{layer = 2.69; req_one_access = null},/obj/structure/cable{d1 = 1; d2 = 2; icon_state = "1-2"},/obj/machinery/door/airlock/maintenance{req_one_access_txt = "29; 47"},/obj/structure/disposalpipe/segment,/turf/simulated/floor/plating,/area/luna/maintenance/starboard2)
 "btp" = (/obj/machinery/atmospherics/pipe/simple/scrubbers/hidden,/turf/simulated/wall,/area/medical/chemistry)
-"btq" = (/obj/structure/table,/obj/item/weapon/hand_labeler,/obj/item/weapon/packageWrap,/obj/item/weapon/screwdriver{pixel_x = -2; pixel_y = 6},/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
+"btq" = (/obj/structure/table,/obj/item/weapon/hand_labeler,/obj/item/stack/packageWrap,/obj/item/weapon/screwdriver{pixel_x = -2; pixel_y = 6},/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
 "btr" = (/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
 "bts" = (/obj/structure/disposalpipe/segment,/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
 "btt" = (/obj/structure/grille,/obj/structure/window/reinforced{dir = 8},/obj/structure/window/reinforced{dir = 4},/obj/machinery/door/firedoor{layer = 2.91; name = "\improper Window Shutter"; req_one_access = null},/turf/simulated/floor/plating,/area/medical/chemistry)
@@ -3731,8 +3731,8 @@
 "btM" = (/obj/structure/disposalpipe/trunk{dir = 4},/obj/machinery/disposal,/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
 "btN" = (/obj/structure/cable{d1 = 1; d2 = 4; icon_state = "1-4"},/obj/structure/cable{d1 = 1; d2 = 2; icon_state = "1-2"},/obj/structure/disposalpipe/segment{dir = 8; icon_state = "pipe-c"},/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
 "btO" = (/obj/machinery/atmospherics/pipe/simple/supply/hidden,/obj/structure/cable{d1 = 4; d2 = 8; icon_state = "4-8"; pixel_x = 0},/obj/machinery/light{dir = 1},/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
-"btP" = (/obj/machinery/atmospherics/pipe/manifold{pipe_color = "red"; dir = 8; icon_state = "manifold-r-f"; initialize_directions = 11; level = 1; name = "pipe manifold"},/obj/structure/table,/obj/item/weapon/reagent_containers/glass/bottle/inaprovaline,/obj/item/weapon/reagent_containers/glass/bottle/inaprovaline,/obj/item/weapon/reagent_containers/glass/bottle/inaprovaline,/obj/item/weapon/reagent_containers/glass/bottle/inaprovaline,/obj/item/weapon/storage/pill_bottle/inaprovaline{pixel_x = 5; pixel_y = -2},/obj/item/weapon/storage/pill_bottle/inaprovaline{pixel_x = 5; pixel_y = -2},/obj/structure/cable{d2 = 8; icon_state = "0-8"},/obj/machinery/power/apc{dir = 1; name = "North APC"; pixel_y = 24},/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
-"btQ" = (/obj/structure/table,/obj/item/weapon/reagent_containers/glass/bottle/antitoxin,/obj/item/weapon/reagent_containers/glass/bottle/antitoxin,/obj/item/weapon/reagent_containers/glass/bottle/antitoxin{pixel_x = 4; pixel_y = 4},/obj/item/weapon/reagent_containers/glass/bottle/antitoxin{pixel_x = 4; pixel_y = 4},/obj/machinery/atmospherics/unary/vent_scrubber{dir = 8; on = 1},/obj/machinery/camera/autoname,/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
+"btP" = (/obj/machinery/atmospherics/pipe/manifold{pipe_color = "red"; dir = 8; icon_state = "manifold-r-f"; initialize_directions = 11; level = 1; name = "pipe manifold"},/obj/structure/table,/obj/item/weapon/storage/box/injectors,/obj/item/weapon/storage/box/injectors,/obj/item/weapon/storage/box/injectors,/obj/item/weapon/storage/box/injectors,/obj/item/weapon/storage/pill_bottle/epinephrine{pixel_x = 5; pixel_y = -2},/obj/item/weapon/storage/pill_bottle/epinephrine{pixel_x = 5; pixel_y = -2},/obj/structure/cable{d2 = 8; icon_state = "0-8"},/obj/machinery/power/apc{dir = 1; name = "North APC"; pixel_y = 24},/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
+"btQ" = (/obj/structure/table,/obj/item/weapon/reagent_containers/glass/bottle/robot/antitoxin,/obj/item/weapon/reagent_containers/glass/bottle/robot/antitoxin,/obj/item/weapon/reagent_containers/glass/bottle/robot/antitoxin{pixel_x = 4; pixel_y = 4},/obj/item/weapon/reagent_containers/glass/bottle/robot/antitoxin{pixel_x = 4; pixel_y = 4},/obj/machinery/atmospherics/unary/vent_scrubber{dir = 8; on = 1},/obj/machinery/camera/autoname,/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
 "btR" = (/obj/structure/table,/obj/item/weapon/reagent_containers/spray/cleaner{desc = "Someone has crossed out the 'Space' from Space Cleaner and written in Chemistry. Scrawled on the back is, 'Okay, whoever filled this with polytrinic acid, it was only funny the first time. It was hard enough replacing the CMO's first cat!'"; name = "Chemistry Cleaner"},/obj/structure/disposalpipe/segment,/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
 "btS" = (/obj/structure/grille,/obj/structure/window/reinforced{dir = 8},/obj/structure/window/reinforced{dir = 4},/obj/machinery/door/firedoor{layer = 2.91; name = "\improper Window Shutter"; req_one_access = null},/obj/structure/window/reinforced,/turf/simulated/floor/plating,/area/medical/chemistry)
 "btT" = (/turf/simulated/wall/r_wall,/area/security/checkpoint3)
@@ -3782,7 +3782,7 @@
 "buL" = (/obj/structure/disposalpipe/segment,/obj/structure/grille,/obj/structure/window/reinforced{dir = 4},/obj/structure/window/reinforced{dir = 8},/obj/structure/window/reinforced,/turf/simulated/floor/plating,/area/medical/surgery)
 "buM" = (/obj/structure/grille,/obj/structure/window/reinforced{dir = 4},/obj/structure/window/reinforced{dir = 1},/obj/structure/window/reinforced{dir = 8},/turf/simulated/floor/plating,/area/medical/medbay)
 "buN" = (/obj/machinery/iv_drip,/turf/simulated/floor{icon_state = "white"},/area/medical/medbay)
-"buO" = (/obj/structure/table,/obj/item/weapon/storage/box/cdeathalarm_kit,/obj/item/weapon/storage/box/autoinjectors{pixel_x = 4; pixel_y = 4},/turf/simulated/floor{icon_state = "white"},/area/medical/medbay)
+"buO" = (/obj/structure/table,/obj/item/weapon/storage/box/cdeathalarm_kit,/obj/item/weapon/storage/box/injectors{pixel_x = 4; pixel_y = 4},/turf/simulated/floor{icon_state = "white"},/area/medical/medbay)
 "buP" = (/obj/structure/table,/obj/item/weapon/gun/syringe,/turf/simulated/floor{icon_state = "white"},/area/medical/medbay)
 "buQ" = (/obj/structure/table,/obj/item/weapon/storage/firstaid/regular{pixel_x = 1; pixel_y = 2},/turf/simulated/floor{icon_state = "white"},/area/medical/medbay)
 "buR" = (/obj/structure/table,/obj/item/stack/sheet/mineral/plasma{amount = 5},/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
@@ -3849,11 +3849,11 @@
 "bwa" = (/obj/machinery/atmospherics/pipe/simple/scrubbers/hidden{dir = 4},/obj/machinery/door/airlock/glass_medical{id_tag = null; name = "Chemistry Lab"; req_access_txt = "5; 33"},/obj/machinery/door/firedoor{layer = 2.69; req_one_access = null},/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
 "bwb" = (/obj/machinery/atmospherics/pipe/simple/scrubbers/hidden{dir = 4},/obj/item/device/radio/intercom/south,/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
 "bwc" = (/obj/machinery/atmospherics/pipe/simple/scrubbers/hidden{dir = 4},/obj/structure/closet/secure_closet/chemical,/obj/machinery/alarm{dir = 1; pixel_y = -22},/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
-"bwd" = (/obj/machinery/atmospherics/pipe/simple/scrubbers/hidden{dir = 4},/obj/machinery/atmospherics/pipe/simple/supply/hidden,/obj/structure/table,/obj/item/weapon/storage/box/beakers{pixel_x = -1; pixel_y = -1; pixel_x = 2; pixel_y = 2},/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
+"bwd" = (/obj/machinery/atmospherics/pipe/simple/scrubbers/hidden{dir = 4},/obj/machinery/atmospherics/pipe/simple/supply/hidden,/obj/structure/table,/obj/item/weapon/storage/box/beakers{pixel_x = 2; pixel_y = 2},/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
 "bwe" = (/obj/machinery/atmospherics/pipe/manifold{pipe_color = "red"; dir = 4; icon_state = "manifold-r-f"; initialize_directions = 11; level = 1; name = "pipe manifold"},/obj/structure/table,/obj/item/weapon/reagent_containers/glass/beaker/large,/obj/item/weapon/reagent_containers/dropper{pixel_y = -4},/obj/structure/cable{d1 = 1; d2 = 2; icon_state = "1-2"},/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
 "bwf" = (/obj/machinery/chem_dispenser,/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
 "bwg" = (/obj/structure/table,/obj/item/weapon/reagent_containers/glass/beaker/large,/obj/item/weapon/reagent_containers/dropper{pixel_y = -4},/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
-"bwh" = (/obj/structure/table,/obj/item/weapon/storage/box/beakers{pixel_x = -1; pixel_y = -1; pixel_x = 2; pixel_y = 2},/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
+"bwh" = (/obj/structure/table,/obj/item/weapon/storage/box/beakers{pixel_x = 2; pixel_y = 2},/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
 "bwi" = (/obj/structure/closet/secure_closet/chemical,/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
 "bwj" = (/obj/machinery/disposal,/obj/structure/disposalpipe/trunk{dir = 1},/turf/simulated/floor{icon_state = "white"},/area/medical/chemistry)
 "bwk" = (/obj/structure/grille,/obj/structure/window/reinforced{dir = 8},/obj/structure/window/reinforced{dir = 1},/obj/structure/window/reinforced{dir = 4},/obj/machinery/door/firedoor{layer = 2.91; name = "\improper Window Shutter"; req_one_access = null},/obj/structure/window/reinforced,/turf/simulated/floor/plating,/area/medical/chemistry)
@@ -4081,7 +4081,7 @@
 "bAy" = (/obj/machinery/atmospherics/pipe/manifold{pipe_color = "red"; dir = 4; icon_state = "manifold-r-f"; initialize_directions = 11; level = 1; name = "pipe manifold"},/turf/simulated/floor{tag = "icon-green (WEST)"; icon_state = "green"; dir = 8},/area/luna/hallway/secondary/research)
 "bAz" = (/obj/structure/extinguisher_cabinet{pixel_x = -27},/turf/simulated/floor{icon_state = "white"},/area/toxins/lab)
 "bAA" = (/obj/structure/holostool,/obj/machinery/atmospherics/pipe/simple/supply/hidden,/turf/simulated/floor{icon_state = "white"},/area/toxins/lab)
-"bAB" = (/obj/structure/table,/obj/item/weapon/hand_labeler,/obj/item/weapon/packageWrap,/turf/simulated/floor{icon_state = "white"},/area/toxins/lab)
+"bAB" = (/obj/structure/table,/obj/item/weapon/hand_labeler,/obj/item/stack/packageWrap,/turf/simulated/floor{icon_state = "white"},/area/toxins/lab)
 "bAC" = (/obj/structure/table,/obj/machinery/cell_charger,/obj/item/clothing/glasses/science{pixel_y = 4},/turf/simulated/floor{icon_state = "white"},/area/toxins/lab)
 "bAD" = (/turf/simulated/floor{tag = "icon-warnwhitecorner (WEST)"; icon_state = "warnwhitecorner"; dir = 8},/area/toxins/lab)
 "bAE" = (/turf/simulated/floor{tag = "icon-warnwhite (NORTH)"; icon_state = "warnwhite"; dir = 1},/area/toxins/lab)
@@ -4135,7 +4135,7 @@
 "bBA" = (/obj/structure/window/reinforced{dir = 8},/obj/structure/window/reinforced{dir = 4},/obj/structure/cable{d2 = 2; icon_state = "0-2"; pixel_y = 1},/obj/structure/cable{d1 = 2; d2 = 8; icon_state = "2-8"},/obj/machinery/door/firedoor{layer = 2.91; name = "\improper Window Shutter"; req_one_access = null},/obj/structure/grille,/obj/structure/cable{d1 = 4; d2 = 8; icon_state = "4-8"; pixel_x = 0},/obj/structure/window/reinforced{dir = 1},/turf/simulated/floor/plating,/area/toxins/lab)
 "bBB" = (/obj/structure/closet/secure_closet/scientist,/obj/structure/cable{d1 = 4; d2 = 8; icon_state = "4-8"; pixel_x = 0},/turf/simulated/floor{icon_state = "white"},/area/toxins/lab)
 "bBC" = (/obj/structure/holostool,/obj/structure/cable{d1 = 4; d2 = 8; icon_state = "4-8"; pixel_x = 0},/turf/simulated/floor{icon_state = "white"},/area/toxins/lab)
-"bBD" = (/obj/structure/table,/obj/item/weapon/cable_coil,/obj/item/weapon/cell/high{pixel_x = 3},/obj/item/weapon/cell/high,/obj/structure/cable{d1 = 4; d2 = 8; icon_state = "4-8"; pixel_x = 0},/turf/simulated/floor{icon_state = "white"},/area/toxins/lab)
+"bBD" = (/obj/structure/table,/obj/item/stack/cable_coil,/obj/item/weapon/cell/high{pixel_x = 3},/obj/item/weapon/cell/high,/obj/structure/cable{d1 = 4; d2 = 8; icon_state = "4-8"; pixel_x = 0},/turf/simulated/floor{icon_state = "white"},/area/toxins/lab)
 "bBE" = (/obj/structure/table,/obj/item/weapon/stock_parts/console_screen,/obj/item/weapon/stock_parts/console_screen{pixel_x = 3; pixel_y = 4},/obj/item/weapon/stock_parts/matter_bin,/obj/item/weapon/stock_parts/matter_bin{pixel_x = 3; pixel_y = 4},/obj/structure/cable{d1 = 4; d2 = 8; icon_state = "4-8"; pixel_x = 0},/turf/simulated/floor{icon_state = "white"},/area/toxins/lab)
 "bBF" = (/obj/structure/cable{d1 = 4; d2 = 8; icon_state = "4-8"; pixel_x = 0},/turf/simulated/floor{icon_state = "white"},/area/toxins/lab)
 "bBG" = (/obj/item/device/radio/beacon,/obj/structure/cable{d1 = 4; d2 = 8; icon_state = "4-8"; pixel_x = 0},/turf/simulated/floor{icon_state = "white"},/area/toxins/lab)
@@ -4839,7 +4839,7 @@
 "bPc" = (/obj/machinery/portable_atmospherics/canister/air,/turf/simulated/floor,/area/storage/emergency{name = "Emergency Storage A"})
 "bPd" = (/obj/structure/cable{icon_state = "0-4"; d2 = 4},/obj/structure/closet/toolcloset,/obj/machinery/power/apc{dir = 1; name = "North APC"; pixel_y = 24},/turf/simulated/floor,/area/storage/emergency{name = "Emergency Storage A"})
 "bPe" = (/obj/machinery/atmospherics/unary/vent_pump/on{tag = "icon-out (NORTH)"; icon_state = "out"; dir = 1},/obj/structure/table,/obj/structure/cable{d1 = 1; d2 = 8; icon_state = "1-8"},/obj/item/device/flashlight,/obj/item/device/flashlight,/turf/simulated/floor,/area/storage/emergency{name = "Emergency Storage A"})
-"bPf" = (/obj/structure/table,/obj/structure/disposalpipe/segment,/obj/item/weapon/cable_coil,/obj/item/device/t_scanner,/turf/simulated/floor,/area/storage/emergency{name = "Emergency Storage A"})
+"bPf" = (/obj/structure/table,/obj/structure/disposalpipe/segment,/obj/item/stack/cable_coil,/obj/item/device/t_scanner,/turf/simulated/floor,/area/storage/emergency{name = "Emergency Storage A"})
 "bPg" = (/obj/structure/table,/obj/item/device/radio,/obj/item/device/radio,/obj/item/device/radio,/turf/simulated/floor,/area/storage/emergency{name = "Emergency Storage A"})
 "bPh" = (/obj/machinery/atmospherics/pipe/simple/scrubbers/hidden,/turf/simulated/floor,/area/storage/emergency{name = "Emergency Storage A"})
 "bPi" = (/obj/structure/table,/obj/machinery/alarm{pixel_y = 24},/obj/item/device/t_scanner,/turf/simulated/floor,/area/storage/emergency{name = "Emergency Storage A"})
@@ -5860,7 +5860,7 @@
 "ciJ" = (/turf/simulated/floor{dir = 8; icon_state = "warning"; tag = "icon-caution_east"},/area/luna/hallway/primary/services)
 "ciK" = (/obj/structure/disposalpipe/junction{tag = "icon-pipe-y (EAST)"; icon_state = "pipe-y"; dir = 4},/obj/structure/cable{d1 = 1; d2 = 2; icon_state = "1-2"},/obj/structure/closet/toolcloset,/obj/item/device/radio/intercom{pixel_x = -26},/turf/simulated/floor,/area/storage/primary)
 "ciL" = (/obj/structure/disposalpipe/segment{dir = 2; icon_state = "pipe-c"},/turf/simulated/floor,/area/storage/primary)
-"ciM" = (/obj/structure/table,/obj/item/weapon/cable_coil,/obj/item/weapon/cable_coil,/obj/item/weapon/cable_coil,/turf/simulated/floor,/area/storage/primary)
+"ciM" = (/obj/structure/table,/obj/item/stack/cable_coil,/obj/item/stack/cable_coil,/obj/item/stack/cable_coil,/turf/simulated/floor,/area/storage/primary)
 "ciN" = (/obj/structure/table,/obj/item/weapon/storage/toolbox/emergency,/turf/simulated/floor,/area/storage/primary)
 "ciO" = (/obj/structure/table,/obj/item/weapon/weldingtool,/obj/item/clothing/head/welding,/obj/item/device/radio/intercom/east,/turf/simulated/floor,/area/storage/primary)
 "ciP" = (/obj/structure/table,/obj/structure/disposalpipe/segment,/obj/item/clothing/suit/space,/obj/item/clothing/head/helmet/space,/obj/item/clothing/shoes/white,/obj/item/clothing/mask/breath,/turf/simulated/floor,/area/storage/eva)
@@ -5895,7 +5895,7 @@
 "cjs" = (/obj/machinery/camera/autoname{dir = 1},/turf/simulated/floor,/area/storage/eva)
 "cjt" = (/obj/machinery/access_button{command = "cycle_interior"; frequency = 1379; master_tag = "eva_access_console"; name = "EVA Internal Access Button"; pixel_x = 25; pixel_y = 25},/turf/simulated/floor{dir = 4; icon_state = "warning"; tag = "icon-caution_east"},/area/storage/eva)
 "cju" = (/obj/machinery/door/airlock/external{frequency = 1379; id_tag = "eva_airlock_door_int"; name = "Internal EVA Airlock"},/turf/simulated/floor,/area/storage/eva)
-"cjv" = (/obj/machinery/atmospherics/unary/vent_pump{frequency = 1379; id_tag = "eva_airlock_pump"; internal_pressure_bound = 10000; name = "EVA Airlock Pump"},/obj/machinery/embedded_controller/radio/airlock_controller{airpump_tag = "eva_airlock_pump"; exterior_door_tag = "eva_airlock_door_ext"; frequency = 1379; id_tag = "eva_access_console"; interior_door_tag = "eva_airlock_door_int"; name = "EVA Airlock Console"; pixel_y = 25},/obj/machinery/airlock_sensor{frequency = 1379; id_tag = "eva_airlock_sensor"; name = "EVA Airlock Sensor"; pixel_y = -20},/obj/machinery/light/small{dir = 1},/obj/machinery/camera/autoname,/turf/simulated/floor{tag = "icon-warnmulti"; icon_state = "warnmulti"; dir = 2},/area/storage/eva)
+"cjv" = (/obj/machinery/atmospherics/unary/vent_pump{frequency = 1379; id_tag = "eva_airlock_pump"; internal_pressure_bound = 10000; name = "EVA Airlock Pump"},/obj/machinery/embedded_controller/radio/airlock{airpump_tag = "eva_airlock_pump"; exterior_door_tag = "eva_airlock_door_ext"; frequency = 1379; id_tag = "eva_access_console"; interior_door_tag = "eva_airlock_door_int"; name = "EVA Airlock Console"; pixel_y = 25},/obj/machinery/airlock_sensor{frequency = 1379; id_tag = "eva_airlock_sensor"; name = "EVA Airlock Sensor"; pixel_y = -20},/obj/machinery/light/small{dir = 1},/obj/machinery/camera/autoname,/turf/simulated/floor{tag = "icon-warnmulti"; icon_state = "warnmulti"; dir = 2},/area/storage/eva)
 "cjw" = (/obj/machinery/door/airlock/external{frequency = 1379; id_tag = "eva_airlock_door_ext"; name = "External EVA Airlock"},/turf/simulated/floor,/area/storage/eva)
 "cjx" = (/obj/machinery/access_button{command = "cycle_exterior"; frequency = 1379; master_tag = "eva_access_console"; name = "EVA External Access Button"; pixel_x = -25; pixel_y = 25},/turf/space,/area)
 "cjy" = (/obj/machinery/alarm{dir = 4; icon_state = "alarm0"; pixel_x = -22},/turf/simulated/floor,/area/luna/hallway/primary/services)
@@ -6271,7 +6271,7 @@
 "cqE" = (/obj/structure/closet/malf/suits,/turf/simulated/floor,/area/tcommsat/entrance)
 "cqF" = (/obj/machinery/access_button{command = "cycle_exterior"; frequency = 1381; master_tag = "telecoms_airlock"; name = "exterior access button"; pixel_x = 25; pixel_y = 25; req_access_txt = "13"},/turf/simulated/floor/plating/airless,/area)
 "cqG" = (/obj/machinery/door/airlock/external{frequency = 1381; icon_state = "door_locked"; id_tag = "telecoms_outer"; locked = 1; name = "External Access"; req_access = null; req_access_txt = "10;13"},/turf/simulated/floor/plating,/area/tcommsat/entrance)
-"cqH" = (/obj/machinery/camera/xray{c_tag = "External Airlock"; network = list("Tcomsat")},/obj/machinery/atmospherics/unary/vent_pump/high_volume{dir = 4; frequency = 1381; id_tag = "telecoms_pump"},/obj/machinery/embedded_controller/radio/airlock_controller{airpump_tag = "telecoms_pump"; exterior_door_tag = "telecoms_outer"; frequency = 1381; id_tag = "telecoms_airlock"; interior_door_tag = "telecoms_inner"; pixel_x = 0; pixel_y = -25; req_access_txt = "13"; sensor_tag = "telecoms_sensor"},/obj/machinery/airlock_sensor{frequency = 1381; id_tag = "telecoms_sensor"; pixel_x = 12; pixel_y = -25},/turf/simulated/floor/plating,/area/tcommsat/entrance)
+"cqH" = (/obj/machinery/camera/xray{c_tag = "External Airlock"; network = list("Tcomsat")},/obj/machinery/atmospherics/unary/vent_pump/high_volume{dir = 4; frequency = 1381; id_tag = "telecoms_pump"},/obj/machinery/embedded_controller/radio/airlock{airpump_tag = "telecoms_pump"; exterior_door_tag = "telecoms_outer"; frequency = 1381; id_tag = "telecoms_airlock"; interior_door_tag = "telecoms_inner"; pixel_x = 0; pixel_y = -25; req_access_txt = "13"; sensor_tag = "telecoms_sensor"},/obj/machinery/airlock_sensor{frequency = 1381; id_tag = "telecoms_sensor"; pixel_x = 12; pixel_y = -25},/turf/simulated/floor/plating,/area/tcommsat/entrance)
 "cqI" = (/obj/machinery/atmospherics/pipe/simple{dir = 4; icon_state = "intact"; level = 2},/obj/machinery/door/airlock/external{frequency = 1381; icon_state = "door_locked"; id_tag = "telecoms_inner"; locked = 1; name = "External Access"; req_access = null; req_access_txt = "13"},/turf/simulated/floor/plating,/area/tcommsat/entrance)
 "cqJ" = (/obj/machinery/access_button{command = "cycle_interior"; frequency = 1381; master_tag = "telecoms_airlock"; name = "interior access button"; pixel_x = -25; pixel_y = -25; req_access_txt = "13"},/obj/machinery/atmospherics/pipe/simple/supply/hidden{dir = 9},/turf/simulated/floor{dir = 8; icon_state = "warning"},/area/tcommsat/entrance)
 "cqK" = (/obj/machinery/bluespace_beacon,/turf/simulated/floor,/area/tcommsat/entrance)
@@ -6346,7 +6346,7 @@
 "csb" = (/turf/space/transit/west/shuttlespace_we13,/area/syndicate_station/transit)
 "csc" = (/turf/space/transit/west/shuttlespace_we14,/area/syndicate_station/transit)
 "csd" = (/turf/space/transit/west/shuttlespace_we15,/area/syndicate_station/transit)
-"cse" = (/turf/unsimulated/floor{icon = 'icons/turf/snow.dmi'; icon_state = "snow"},/obj/structure/flora/tree/pine,/turf/unsimulated/floor{icon = 'icons/turf/snow.dmi'; icon_state = "gravsnow_corner"; dir = 4},/area/syndicate_mothership)
+"cse" = (/obj/structure/flora/tree/pine,/turf/unsimulated/floor{icon = 'icons/turf/snow.dmi'; icon_state = "snow"},/turf/unsimulated/floor{icon = 'icons/turf/snow.dmi'; icon_state = "gravsnow_corner"; dir = 4},/area/syndicate_mothership)
 "csf" = (/obj/structure/table/woodentable,/obj/item/device/aicard,/turf/simulated/shuttle/floor{tag = "icon-floor4"; icon_state = "floor4"},/area/syndicate_station/start)
 "csg" = (/obj/structure/table/woodentable,/obj/item/weapon/paper_bin{pixel_x = -3; pixel_y = 7},/obj/item/weapon/pen,/turf/simulated/shuttle/floor{tag = "icon-floor4"; icon_state = "floor4"},/area/syndicate_station/start)
 "csh" = (/obj/structure/table/woodentable,/obj/item/weapon/pinpointer/nukeop,/obj/item/weapon/handcuffs,/turf/simulated/shuttle/floor{tag = "icon-floor4"; icon_state = "floor4"},/area/syndicate_station/start)
@@ -6432,7 +6432,7 @@
 "ctJ" = (/obj/structure/table,/obj/item/clothing/gloves/yellow,/obj/item/device/assembly/signaler,/obj/item/clothing/glasses/night,/turf/simulated/shuttle/floor{icon_state = "floor4"},/area/syndicate_station/start)
 "ctK" = (/obj/structure/table,/obj/item/weapon/wrench,/obj/item/clothing/gloves/yellow,/obj/item/device/assembly/infra,/obj/item/clothing/glasses/night,/turf/simulated/shuttle/floor{icon_state = "floor4"},/area/syndicate_station/start)
 "ctL" = (/obj/structure/table,/obj/item/clothing/gloves/yellow,/obj/item/device/assembly/prox_sensor{pixel_x = -8; pixel_y = 4},/obj/item/clothing/glasses/night,/turf/simulated/shuttle/floor{icon_state = "floor4"},/area/syndicate_station/start)
-"ctM" = (/obj/structure/table,/obj/item/weapon/crowbar,/obj/item/weapon/cable_coil{pixel_x = 3; pixel_y = -7},/obj/item/clothing/gloves/yellow,/obj/item/device/assembly/prox_sensor{pixel_x = -8; pixel_y = 4},/obj/item/clothing/glasses/night,/turf/simulated/shuttle/floor{icon_state = "floor4"},/area/syndicate_station/start)
+"ctM" = (/obj/structure/table,/obj/item/weapon/crowbar,/obj/item/stack/cable_coil{pixel_x = 3; pixel_y = -7},/obj/item/clothing/gloves/yellow,/obj/item/device/assembly/prox_sensor{pixel_x = -8; pixel_y = 4},/obj/item/clothing/glasses/night,/turf/simulated/shuttle/floor{icon_state = "floor4"},/area/syndicate_station/start)
 "ctN" = (/obj/structure/stool/bed,/obj/item/weapon/bedsheet/red,/turf/simulated/floor/wood,/area/syndicate_mothership)
 "ctO" = (/turf/simulated/floor/wood,/area/syndicate_mothership)
 "ctP" = (/turf/simulated/floor/wood{icon_state = "wood-broken6"},/area/syndicate_mothership)
@@ -6700,10 +6700,10 @@
 "cyR" = (/turf/simulated/shuttle/wall{dir = 1; icon_state = "wall_floor"},/area/shuttle/specops/centcom)
 "cyS" = (/obj/structure/table/reinforced,/obj/item/weapon/handcuffs,/turf/simulated/shuttle/floor,/area/shuttle/specops/centcom)
 "cyT" = (/turf/space,/turf/simulated/shuttle/wall{tag = "icon-diagonalWall3"; icon_state = "diagonalWall3"; dir = 2},/area/centcom/living)
-"cyU" = (/turf/unsimulated/floor{tag = "icon-white"; icon_state = "white"},/obj/structure/window/reinforced{dir = 1},/turf/simulated/shuttle/wall{tag = "icon-diagonalWall3 (NORTH)"; icon_state = "diagonalWall3"; dir = 1},/area/centcom/living)
+"cyU" = (/obj/structure/window/reinforced{dir = 1},/turf/unsimulated/floor{tag = "icon-white"; icon_state = "white"},/turf/simulated/shuttle/wall{tag = "icon-diagonalWall3 (NORTH)"; icon_state = "diagonalWall3"; dir = 1},/area/centcom/living)
 "cyV" = (/obj/structure/window/reinforced{dir = 1},/turf/unsimulated/floor{tag = "icon-white"; icon_state = "white"},/area/centcom/living)
 "cyW" = (/obj/machinery/door/window{dir = 1},/turf/unsimulated/floor{tag = "icon-white"; icon_state = "white"},/area/centcom/living)
-"cyX" = (/turf/unsimulated/floor{tag = "icon-white"; icon_state = "white"},/obj/structure/window/reinforced{dir = 1},/turf/simulated/shuttle/wall{tag = "icon-diagonalWall3 (WEST)"; icon_state = "diagonalWall3"; dir = 8},/area/centcom/living)
+"cyX" = (/obj/structure/window/reinforced{dir = 1},/turf/unsimulated/floor{tag = "icon-white"; icon_state = "white"},/turf/simulated/shuttle/wall{tag = "icon-diagonalWall3 (WEST)"; icon_state = "diagonalWall3"; dir = 8},/area/centcom/living)
 "cyY" = (/obj/structure/bush{tag = "icon-plant2"; icon_state = "plant2"},/turf/unsimulated/floor{tag = "icon-grass1 (WEST)"; icon_state = "grass1"; dir = 8},/area/centcom/evac)
 "cyZ" = (/turf/simulated/shuttle/wall{icon_state = "wall_space"},/area/shuttle/specops/centcom)
 "cza" = (/obj/machinery/door/unpowered/shuttle,/turf/simulated/shuttle/floor,/area/shuttle/specops/centcom)
@@ -7145,7 +7145,7 @@
 "cHu" = (/obj/machinery/computer/mech_bay_power_console,/obj/structure/cable{d2 = 2; icon_state = "0-2"; pixel_y = 1},/turf/simulated/floor/airless{tag = "icon-asteroidfloor (NORTHWEST)"; name = "floor"; icon_state = "asteroidfloor"; dir = 9},/area/mine/explored)
 "cHv" = (/turf/simulated/wall,/area/mine/eva)
 "cHw" = (/obj/machinery/light/small{dir = 1},/turf/simulated/floor{dir = 9; icon_state = "warning"; tag = "icon-corner_east"},/area/mine/eva)
-"cHx" = (/obj/machinery/embedded_controller/radio/airlock_controller{airpump_tag = "mining_base_pump"; exterior_door_tag = "mining_base_outer"; frequency = 1379; id_tag = "mining_base_airlock"; interior_door_tag = "mining_base_inner"; pixel_x = 25; pixel_y = 0; req_access_txt = null; sensor_tag = "mining_base_sensor"},/turf/simulated/floor{dir = 5; icon_state = "warning"; tag = "icon-corner_south"},/area/mine/eva)
+"cHx" = (/obj/machinery/embedded_controller/radio/airlock{airpump_tag = "mining_base_pump"; exterior_door_tag = "mining_base_outer"; frequency = 1379; id_tag = "mining_base_airlock"; interior_door_tag = "mining_base_inner"; pixel_x = 25; pixel_y = 0; req_access_txt = null; sensor_tag = "mining_base_sensor"},/turf/simulated/floor{dir = 5; icon_state = "warning"; tag = "icon-corner_south"},/area/mine/eva)
 "cHy" = (/obj/structure/table,/obj/machinery/access_button{command = "cycle_interior"; frequency = 1379; master_tag = "mining_base_airlock"; name = "Mining Airlock Control Button"; pixel_x = -24},/turf/simulated/floor,/area/mine/eva)
 "cHz" = (/obj/structure/cable{d1 = 1; d2 = 2; icon_state = "1-2"},/obj/structure/cable{d1 = 1; d2 = 4; icon_state = "1-4"},/turf/simulated/floor,/area/mine/eva)
 "cHA" = (/obj/structure/dispenser/oxygen,/obj/structure/cable{d2 = 8; icon_state = "0-8"},/obj/machinery/power/apc{cell_type = 5000; dir = 4; name = "East APC"; pixel_x = 24; pixel_y = 0},/turf/simulated/floor,/area/mine/eva)
@@ -7385,7 +7385,6 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 akxaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 "}
-
 (1,1,2) = {"
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
@@ -7537,7 +7536,6 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aSjaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 "}
-
 (1,1,3) = {"
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
@@ -7689,7 +7687,6 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 bQhaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 "}
-
 (1,1,4) = {"
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
@@ -7841,7 +7838,6 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 clAaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 "}
-
 (1,1,5) = {"
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
@@ -7993,7 +7989,6 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 "}
-
 (1,1,6) = {"
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
@@ -8145,7 +8140,6 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacrccrBcrCcrDcrEcrqcrrcrscrtcrAcrucrvcrwcrxcrycrzcrBcrCcrDcrEcrqcrrcrscrtcrAcrucrvcrwcrxcrbaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaacrhcricrjcrkcrmcrncrocracrbcrccrdcrecrlcrfcrgcrhcricrjcrkcrmcrncrocracrbcrccrdcrecrlcrfcrgaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 "}
-
 (1,1,7) = {"
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
@@ -8297,7 +8291,6 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 "}
-
 (1,1,8) = {"
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
@@ -8449,7 +8442,6 @@ aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 "}
-
 (1,1,9) = {"
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
