@@ -71,7 +71,7 @@
 
 	dat += text("<br>Stacking: [machine.stack_amt]<br><br>")
 
-	user << browse("[dat]", "window=console_stacking_machine")
+	user << browse_html("[dat]", "window=console_stacking_machine")
 	onclose(user, "console_stacking_machine")
 
 /obj/machinery/mineral/stacking_unit_console/Topic(href, href_list)

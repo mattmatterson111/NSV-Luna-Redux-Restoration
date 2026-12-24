@@ -346,7 +346,7 @@
 		var/dat = "<TT><center><b>[vendorname]</b></center><hr /><br>" //display the name, and added a horizontal rule
 		dat += "<b>You have selected [currently_vending.product_name].<br>Please swipe your ID to pay for the article.</b><br>"
 		dat += "<a href='byond://?src=\ref[src];cancel_buying=1'>Cancel</a>"
-		user << browse(dat, "window=vending")
+		user << browse_html(dat, "window=vending")
 		onclose(user, "")
 		return*/
 
@@ -407,7 +407,7 @@
 		if (product_slogans != "")
 			dat += "The speaker switch is [src.shut_up ? "off" : "on"]. <a href='?src=\ref[src];togglevoice=[1]'>Toggle</a>"
 
-	user << browse(dat, "window=vending")
+	user << browse_html("<HEAD><TITLE>[vendorname]</TITLE></HEAD>[dat]", "window=vending")
 	onclose(user, "")
 	return
 

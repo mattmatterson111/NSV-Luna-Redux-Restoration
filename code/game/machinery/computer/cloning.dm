@@ -185,7 +185,7 @@
 			dat += "<b><a href='byond://?src=\ref[src];menu=3'>No</a></b>"
 
 
-	user << browse(dat, "window=cloning")
+	user << browse_html(dat, "window=cloning")
 	onclose(user, "cloning")
 	return
 

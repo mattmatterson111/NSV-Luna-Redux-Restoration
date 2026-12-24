@@ -100,7 +100,7 @@
 		t += log
 	t += "</table>"
 	t += "</FONT></PRE></TT>"
-	user << browse(t, "window=crewcomp;size=900x600")
+	user << browse_html(t, "window=crewcomp;size=900x600")
 	onclose(user, "crewcomp")
 
 

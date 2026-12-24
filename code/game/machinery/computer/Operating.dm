@@ -65,7 +65,7 @@
 <BR>
 <B>No Patient Detected</B>
 "}
-	user << browse(dat, "window=op")
+	user << browse_html(dat, "window=op")
 	onclose(user, "op")
 
 

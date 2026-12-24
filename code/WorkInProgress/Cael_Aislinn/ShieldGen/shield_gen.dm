@@ -126,7 +126,7 @@
 	t += "<hr>"
 	t += "<A href='?src=\ref[src]'>Refresh</A> "
 	t += "<A href='?src=\ref[src];close=1'>Close</A><BR>"
-	user << browse(t, "window=shield_generator;size=500x800")
+	user << browse_html(t, "window=shield_generator;size=500x800")
 	user.set_machine(src)
 
 /obj/machinery/shield_gen/process()

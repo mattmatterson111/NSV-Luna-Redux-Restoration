@@ -36,4 +36,4 @@
 
 	output+="</table></center>"
 
-	user << browse(output, "window=accaunts;size=600x400")
+	user << browse_html(output, "window=accaunts;size=600x400")

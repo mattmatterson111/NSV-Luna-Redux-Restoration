@@ -316,7 +316,7 @@
 	</body></html>
 	"}
 
-	usr << browse(dat, "window=players;size=600x480")
+	usr << browse_html(dat, "window=players;size=600x480")
 
 //The old one
 /datum/admins/proc/player_panel_old()
@@ -374,7 +374,7 @@
 
 	dat += "</table></body></html>"
 
-	usr << browse(dat, "window=players;size=640x480")
+	usr << browse_html(dat, "window=players;size=640x480")
 
 
 
@@ -522,6 +522,6 @@
 			dat += "</table>"
 
 		dat += "</body></html>"
-		usr << browse(dat, "window=roundstatus;size=400x500")
+		usr << browse_html(dat, "window=roundstatus;size=400x500")
 	else
 		alert("The game hasn't started yet!")

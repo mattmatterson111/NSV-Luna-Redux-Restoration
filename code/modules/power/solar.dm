@@ -427,7 +427,7 @@ var/list/solars_list = list()
 		if(1)
 			t += "<B>CW</B> <A href='?src=\ref[src];trackdir=-1'>CCW</A><BR>"
 	t += "<A href='?src=\ref[src];close=1'>Close</A></TT>"
-	user << browse(t, "window=solcon")
+	user << browse_html(t, "window=solcon")
 	onclose(user, "solcon")
 	return
 

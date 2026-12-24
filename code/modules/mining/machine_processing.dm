@@ -121,7 +121,7 @@
 		dat+="---No Materials Loaded---"
 
 
-	user << browse("[dat]", "window=console_processing_unit")
+	user << browse_html("[dat]", "window=console_processing_unit")
 	onclose(user, "console_processing_unit")
 
 

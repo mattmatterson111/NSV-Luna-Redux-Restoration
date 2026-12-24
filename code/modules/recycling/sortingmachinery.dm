@@ -183,7 +183,7 @@
 
 		dat += "</tr></table><br>Current Selection: [currTag ? TAGGERLOCATIONS[currTag] : "None"]</tt>"
 
-		user << browse(dat, "window=destTagScreen;size=450x350")
+		user << browse_html(dat, "window=destTagScreen;size=450x350")
 		onclose(user, "destTagScreen")
 
 	attack_self(mob/user as mob)

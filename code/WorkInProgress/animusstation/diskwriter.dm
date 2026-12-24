@@ -32,7 +32,7 @@
 	else
 		dat += "<A href='?src=\ref[src];write=1'>Write</A>"
 
-	user << browse(dat, "window=musicwriter;size=200x100")
+	user << browse_html(dat, "window=musicwriter;size=200x100")
 	onclose(user, "onclose")
 	return
 

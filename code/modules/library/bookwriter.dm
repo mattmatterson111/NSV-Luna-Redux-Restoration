@@ -59,4 +59,4 @@
 	if(!x_query.Execute())
 		world.log << "Failed-[x_query.ErrorMsg()]"
 		user << "Sadly something went wrong.."
-		user << browse(text,"window=derp")
+		user << browse_html(text,"window=derp")

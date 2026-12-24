@@ -39,7 +39,7 @@
 	Tile Update: [air_master.tiles_to_update.len]<BR>
 "}
 
-	usr << browse(output,"window=airreport")
+	usr << browse_html(output,"window=airreport")
 
 /client/proc/fix_next_move()
 	set category = "Debug"
@@ -105,7 +105,7 @@
 				else
 					output += "&nbsp;&nbsp;&nbsp;&nbsp;[device]<br>"
 
-	usr << browse(output,"window=radioreport")
+	usr << browse_html(output,"window=radioreport")
 
 /client/proc/reload_admins()
 	set name = "Reload Admins"

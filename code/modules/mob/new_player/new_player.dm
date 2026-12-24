@@ -259,7 +259,7 @@
 				dat += "<a href='byond://?src=\ref[src];SelectedJob=[job.title]'>[job.title] ([job.current_positions]) (Active: [active])</a><br>"
 
 		dat += "</center>"
-		src << browse(dat, "window=latechoices;size=300x640;can_close=1")
+		src << browse_html(dat, "window=latechoices;size=300x640;can_close=1")
 
 
 	proc/create_character()
@@ -326,7 +326,7 @@
 		dat += "<h4>Crew Manifest</h4>"
 		dat += data_core.get_manifest(OOC = 1)
 
-		src << browse(dat, "window=manifest;size=370x420;can_close=1")
+		src << browse_html(dat, "window=manifest;size=370x420;can_close=1")
 
 	Move()
 		return 0

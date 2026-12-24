@@ -157,7 +157,7 @@
 		dat += "<br>It has [grown_seed.flower_colour ? "<font color='[grown_seed.flower_colour]'>flowers</font>" : "flowers"]."
 
 	if(dat)
-		user << browse(dat,"window=plant_analyzer")
+		user << browse_html(dat,"window=plant_analyzer")
 
 	return
 

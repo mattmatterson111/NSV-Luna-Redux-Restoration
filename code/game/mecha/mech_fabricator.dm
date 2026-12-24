@@ -597,7 +597,7 @@
 				</table>
 				</body>
 				</html>"}
-	user << browse(dat, "window=mecha_fabricator;size=1000x400")
+	user << browse_html(dat, "window=mecha_fabricator;size=1000x400")
 	onclose(user, "mecha_fabricator")
 	return
 

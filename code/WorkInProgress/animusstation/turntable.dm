@@ -128,7 +128,7 @@
 			t += "<td height='50' weight='50'><font color='maroon'>D</font><font color='[lastcolor]'>isk empty</font></td>"
 
 	t += "</table></div></body>"
-	user << browse(t, "window=turntable;size=450x700;can_resize=0")
+	user << browse_html(t, "window=turntable;size=450x700;can_resize=0")
 	onclose(user, "turntable")
 	return
 

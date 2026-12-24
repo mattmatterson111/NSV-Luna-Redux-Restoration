@@ -63,7 +63,7 @@
 
 		t += "<BR><HR><A href='?src=\ref[src];close=1'>Close</A></TT>"
 
-	user << browse(t, "window=lascomp;size=420x700")
+	user << browse_html(t, "window=lascomp;size=420x700")
 	onclose(user, "lascomp")
 
 

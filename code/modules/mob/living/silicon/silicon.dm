@@ -204,5 +204,5 @@
 	if(data_core)
 		dat += data_core.get_manifest(1) // make it monochrome
 	dat += "<br>"
-	src << browse(dat, "window=airoster")
+	src << browse_html(dat, "window=airoster")
 	onclose(src, "airoster")

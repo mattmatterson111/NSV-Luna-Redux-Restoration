@@ -111,7 +111,7 @@ Flow Rate Regulator: <A href='?src=\ref[src];volume_adj=-1000'>-</A> <A href='?s
 <A href='?src=\ref[user];mach_close=scrubber'>Close</A><BR>
 "}
 
-	user << browse(output_text, "window=scrubber;size=600x300")
+	user << browse_html(output_text, "window=scrubber;size=600x300")
 	onclose(user, "scrubber")
 	return
 

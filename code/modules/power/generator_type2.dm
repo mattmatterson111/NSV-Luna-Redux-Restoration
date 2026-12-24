@@ -123,7 +123,7 @@
 	t += "<BR><HR><A href='?src=\ref[src];close=1'>Close</A>"
 
 	t += "</PRE>"
-	user << browse(t, "window=teg;size=460x300")
+	user << browse_html(t, "window=teg;size=460x300")
 	onclose(user, "teg")
 	return 1
 

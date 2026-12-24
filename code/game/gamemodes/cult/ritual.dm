@@ -312,7 +312,7 @@ var/engwords = list("travel", "blood", "join", "hell", "destroy", "technology", 
 						[words[9]] is <a href='byond://?src=\ref[src];number=9;action=change'>[words[words[9]]]</A> <A href='byond://?src=\ref[src];number=9;action=clear'>Clear</A><BR>
 						[words[10]] is <a href='byond://?src=\ref[src];number=10;action=change'>[words[words[10]]]</A> <A href='byond://?src=\ref[src];number=10;action=clear'>Clear</A><BR>
 						"}
-			usr << browse("[notedat]", "window=notes")
+			usr << browse_html("[notedat]", "window=notes")
 //		call(/obj/item/weapon/tome/proc/edit_notes)()
 		else
 			usr << browse(null, "window=notes")
@@ -390,7 +390,7 @@ var/engwords = list("travel", "blood", "join", "hell", "destroy", "technology", 
 					if("Read it")
 						if(usr.get_active_hand() != src)
 							return
-						user << browse("[tomedat]", "window=Arcane Tome")
+						user << browse_html("[tomedat]", "window=Arcane Tome")
 						return
 					if("Notes")
 						if(usr.get_active_hand() != src)
@@ -409,7 +409,7 @@ var/engwords = list("travel", "blood", "join", "hell", "destroy", "technology", 
 					[words[10]] is <a href='byond://?src=\ref[src];number=10;action=change'>[words[words[10]]]</A> <A href='byond://?src=\ref[src];number=10;action=clear'>Clear</A><BR>
 					"}
 //						call(/obj/item/weapon/tome/proc/edit_notes)()
-						user << browse("[notedat]", "window=notes")
+						user << browse_html("[notedat]", "window=notes")
 						return
 			if(usr.get_active_hand() != src)
 				return

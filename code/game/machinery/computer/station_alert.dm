@@ -45,7 +45,7 @@
 			else
 				dat += "-- All Systems Nominal<BR>\n"
 			dat += "<BR>\n"
-		user << browse(dat, "window=alerts")
+		user << browse_html(dat, "window=alerts")
 		onclose(user, "alerts")
 
 

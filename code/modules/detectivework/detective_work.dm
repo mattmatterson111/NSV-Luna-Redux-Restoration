@@ -121,7 +121,7 @@ obj/machinery/computer/forensic_scanning
 				<tt>[scan_data]</tt>"}
 				if(scan_data && !scan_process)
 					dat += "<br><a href='?src=\ref[src];operation=erase'>{Erase Data}</a>"
-		user << browse(dat,"window=scanner")
+		user << browse_html(dat,"window=scanner")
 		onclose(user,"scanner")
 
 

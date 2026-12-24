@@ -102,7 +102,7 @@ Auto Mode Target Shield Charge %: <a href="?src=\ref[src]&auto=1">M</a> <a href=
 Manual Mode Generation Rate:      <a href="?src=\ref[src]&man=1">M</a> <a href="?src=\ref[src]&man=2">--</a> <a href="?src=\ref[src]&man=3">-</a> [ManualConversionRate] <a href="?src=\ref[src]&man=4">+</a> <a href="?src=\ref[src]&man=5">++</a> <a href="?src=\ref[src]&man=6">M</a>
 </pre></body></html>"}
 
-	user << browse(dat, "window=shieldgen&size=800x200")
+	user << browse_html(dat, "window=shieldgen&size=800x200")
 	onclose(user, "shieldgen")
 
 	return

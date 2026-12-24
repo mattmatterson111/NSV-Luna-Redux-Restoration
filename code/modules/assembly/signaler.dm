@@ -66,7 +66,7 @@
 	<A href='byond://?src=\ref[src];code=5'>+</A><BR>
 	[t1]
 	</TT>"}
-		user << browse(dat, "window=radio")
+		user << browse_html(dat, "window=radio")
 		onclose(user, "radio")
 		return
 

@@ -36,7 +36,7 @@
 		"}
 
 
-		user << browse(dat, "window=freezegun;size=450x300;can_resize=1;can_close=1;can_minimize=1")
+		user << browse_html(dat, "window=freezegun;size=450x300;can_resize=1;can_close=1;can_minimize=1")
 		onclose(user, "window=freezegun", src)
 
 

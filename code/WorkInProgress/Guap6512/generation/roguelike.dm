@@ -140,7 +140,7 @@ mob
 							text += T.text
 					text += "<BR>"
 				text += "</font></TT>"
-				src << browse(text)
+				src << browse_html(text)
 			say(msg as text)
 				world << "<B>[usr]:</B> [html_encode(copytext(msg,1,500))]"
 */

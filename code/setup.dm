@@ -1,4 +1,17 @@
-//This file was auto-corrected by findeclaration.exe on 25.5.2012 20:42:31
+//Because Lummox fucking HATES ME, BYOND 516 won't show a fucking page correctly unless it has a tag it recognizes.
+#define browse_html(body, options...) browse(browser_html(body), ##options)
+
+//VSCode find and replace (regex on, match case off) so you can do this yourself with your old shitty as fuck code.
+//Find:    (<<\s*)browse\s*\((?!\s*(?:null\b|\{?"\s*<(?:!doctype|html)))
+//Replace: $1browse_html(
+
+/proc/browser_html(body) //I despise byond 516 sometimes. Not all the time. Just sometimes.
+	if(body && istext(body) && !findtext(body, "<!doctype"))
+		return "<HTML>[body]"
+	return body
+
+//This file was auto-corrected by findeclaration.exe on 25.5.2012 20:42:31 
+//Here I am 15 years later, I still don't know what findeclaration.exe is. I couldn't find it in the files so it must be too old to have been saved.
 
 #define DEBUG
 

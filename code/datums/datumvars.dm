@@ -333,7 +333,7 @@ client
 
 		html += "</body></html>"
 
-		usr << browse(html, "window=variables\ref[D];size=475x650")
+		usr << browse_html(html, "window=variables\ref[D];size=475x650")
 
 		return
 

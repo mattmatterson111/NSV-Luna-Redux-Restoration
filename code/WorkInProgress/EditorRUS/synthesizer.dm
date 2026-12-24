@@ -167,7 +167,7 @@ var/list/instruments_A5files = list('sound/synthesizer/PianoA5.ogg', 'sound/synt
 		else
 			dat += "<A href='?src=\ref[src];help=2'>Show Help</A><BR>"
 	dat += "</BODY></HTML>"
-	user << browse(dat, "window=piano;size=700x300")
+	user << browse_html(dat, "window=piano;size=700x300")
 	onclose(user, "piano")
 
 /obj/structure/device/piano/synthesizer/Topic(href, href_list)

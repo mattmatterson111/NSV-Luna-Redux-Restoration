@@ -256,7 +256,7 @@
 
 
 		user.set_machine(src)
-		user << browse(dat, "window=disposal;size=360x170")
+		user << browse_html(dat, "window=disposal;size=360x170")
 		onclose(user, "disposal")
 
 	// handle machine interaction
@@ -1128,7 +1128,7 @@
 
 			if (i%4==0)
 				dat += "</tr><tr>"
-		user << browse(dat, "window=destTagScreenPipe;size=450x350")
+		user << browse_html(dat, "window=destTagScreenPipe;size=450x350")
 		onclose(user, "destTagScreenPipe")
 
 

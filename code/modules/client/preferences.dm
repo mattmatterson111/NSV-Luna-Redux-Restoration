@@ -391,7 +391,7 @@ var/const/MAX_SAVE_SLOTS = 10
 		HTML += "</tt>"
 
 		user << browse(null, "window=preferences")
-		user << browse(HTML, "window=mob_occupation;size=[width]x[height]")
+		user << browse_html(HTML, "window=mob_occupation;size=[width]x[height]")
 		//var/datum/browser/popup = new(user, "Occupation", "Occupation", width, height)
 		//popup.set_content(HTML)
 		//popup.set_window_options("can_close=0;")
@@ -415,7 +415,7 @@ var/const/MAX_SAVE_SLOTS = 10
 		HTML += "</center></tt>"
 
 		user << browse(null, "window=preferences")
-		user << browse(HTML, "window=disabil;size=350x300")
+		user << browse_html(HTML, "window=disabil;size=350x300")
 		return
 
 	proc/SetRecords(mob/user)
@@ -449,7 +449,7 @@ var/const/MAX_SAVE_SLOTS = 10
 		HTML += "</center></tt>"
 
 		user << browse(null, "window=preferences")
-		user << browse(HTML, "window=records;size=350x300")
+		user << browse_html(HTML, "window=records;size=350x300")
 		return
 
 	proc/SetAntagoptions(mob/user)
@@ -465,7 +465,7 @@ var/const/MAX_SAVE_SLOTS = 10
 		HTML += "</center></tt>"
 
 		user << browse(null, "window=preferences")
-		user << browse(HTML, "window=antagoptions")
+		user << browse_html(HTML, "window=antagoptions")
 		return
 
 	proc/SetFlavorText(mob/user)
@@ -504,7 +504,7 @@ var/const/MAX_SAVE_SLOTS = 10
 		HTML +="<a href='?src=\ref[user];preference=flavor_text;task=done'>\[Done\]</a>"
 		HTML += "<tt>"
 		user << browse(null, "window=preferences")
-		user << browse(HTML, "window=flavor_text;size=430x300")
+		user << browse_html(HTML, "window=flavor_text;size=430x300")
 		return
 
 	proc/SetJob(mob/user, role)
@@ -1152,7 +1152,7 @@ var/const/MAX_SAVE_SLOTS = 10
 		dat += "<hr>"
 		dat += "<a href='byond://?src=\ref[user];preference=close_load_dialog'>Close</a><br>"
 		dat += "</center></tt>"
-		user << browse(dat, "window=saves;size=300x390")
+		user << browse_html(dat, "window=saves;size=300x390")
 
 	proc/close_load_dialog(mob/user)
 		user << browse(null, "window=saves")

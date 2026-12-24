@@ -98,7 +98,7 @@
 		dat += "<a href='?src=\ref[src];refresh=1'>Refresh</a> "
 		dat += "<a href='?src=\ref[src];close=1'>Close</a>"
 
-	user << browse(dat, "window=core_control;size=500x400")
+	user << browse_html(dat, "window=core_control;size=500x400")
 	onclose(user, "core_control")
 	user.set_machine(src)
 

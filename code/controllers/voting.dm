@@ -42,7 +42,7 @@ datum/controller/vote
 			else
 				for(var/client/C in voting)
 					if(C)
-						C << browse(vote.interface(C),"window=vote;can_close=0")
+						C << browse_html(vote.interface(C),"window=vote;can_close=0")
 
 				voting.Cut()
 
@@ -374,4 +374,4 @@ datum/controller/vote
 	set name = "Vote"
 
 	if(vote)
-		src << browse(vote.interface(client),"window=vote;can_close=0")
+		src << browse_html(vote.interface(client),"window=vote;can_close=0")

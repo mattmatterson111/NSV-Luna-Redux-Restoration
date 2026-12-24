@@ -41,7 +41,7 @@
 	else
 		dat +=	"<br><b>Back:</b> <a href='?src=\ref[src];add_inv=back'>Nothing</a>"
 
-	user << browse(dat, text("window=mob[];size=325x500", name))
+	user << browse_html(dat, text("window=mob[];size=325x500", name))
 	onclose(user, "mob[real_name]")
 	return
 

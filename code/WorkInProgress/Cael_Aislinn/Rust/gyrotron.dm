@@ -184,5 +184,5 @@
 			t += "<b><font color=red>Gyrotron unresponsive</font></b>"
 		t += "<hr>"
 		t += "<A href='?src=\ref[src];close=1'>Close</A><BR>"
-		user << browse(t, "window=gyro_monitor;size=500x800")
+		user << browse_html(t, "window=gyro_monitor;size=500x800")
 		user.machine = src

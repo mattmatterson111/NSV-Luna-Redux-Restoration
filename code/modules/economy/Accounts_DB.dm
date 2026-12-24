@@ -79,7 +79,7 @@
 						dat += "</tr>"
 					dat += "</table>"
 
-		user << browse(dat,"window=account_db;size=700x650")
+		user << browse_html(dat,"window=account_db;size=700x650")
 	else
 		user << browse(null,"window=account_db")
 

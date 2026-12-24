@@ -45,7 +45,7 @@
 	if(..(user))
 		return
 	if(level_check()==0)	return
-	user << browse(return_text(),"window=computer")
+	user << browse_html(return_text(),"window=computer")
 	user.set_machine(src)
 	onclose(user, "computer")
 

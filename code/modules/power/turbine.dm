@@ -162,7 +162,7 @@
 	t += "</PRE><HR><A href='?src=\ref[src];close=1'>Close</A>"
 
 	t += "</TT>"
-	user << browse(t, "window=turbine")
+	user << browse_html(t, "window=turbine")
 	onclose(user, "turbine")
 
 	return
@@ -271,7 +271,7 @@
 	else
 		dat += "\red<B>No compatible attached compressor found."
 
-	user << browse(dat, "window=computer;size=400x500")
+	user << browse_html(dat, "window=computer;size=400x500")
 	onclose(user, "computer")
 	return
 

@@ -435,7 +435,7 @@
 	<BR><A href='?src=\ref[user];refresh=1'>Refresh</A>
 	<BR><A href='?src=\ref[user];mach_close=mob[name]'>Close</A>
 	<BR>"}
-	user << browse(dat, text("window=mob[name];size=340x480"))
+	user << browse_html(dat, text("window=mob[name];size=340x480"))
 	onclose(user, "mob[name]")
 	return
 

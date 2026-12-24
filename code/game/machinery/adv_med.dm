@@ -249,7 +249,7 @@
 			dat = "<font color='red'> Error: No Body Scanner connected.</font>"
 
 	dat += text("<BR><A href='?src=\ref[];mach_close=scanconsole'>Close</A>", user)
-	user << browse(dat, "window=scanconsole;size=430x600")
+	user << browse_html(dat, "window=scanconsole;size=430x600")
 	update_icon()
 	return
 

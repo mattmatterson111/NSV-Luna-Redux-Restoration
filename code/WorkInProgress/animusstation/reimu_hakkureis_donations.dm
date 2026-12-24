@@ -120,7 +120,7 @@ var/list/datum/donator/donators = list()
 					dat += "<hr><b>[cat_name]</b><br>"
 				cur_cat = cat_name
 				dat += "<a href='?src=\ref[src];itemid=[i]'>[prize.item_name] : [prize.cost]</a><br>"
-		usr << browse(dat, "window=donatorpanel;size=250x400")
+		usr << browse_html(dat, "window=donatorpanel;size=250x400")
 
 	Topic(href, href_list)
 		var/id = text2num(href_list["itemid"])
@@ -238,9 +238,9 @@ proc/build_prizes_list()
 			if(D)
 				D.show()
 			else
-				usr << browse ("<b>You have not donated or the database is inaccessible.</b>", "window=donatorpanel")
+				usr << browse_html("<b>You have not donated or the database is inaccessible.</b>", "window=donatorpanel")
 		else
-			usr << browse ("<b>You have not donated or the database is inaccessible.</b>", "window=donatorpanel")
+			usr << browse_html("<b>You have not donated or the database is inaccessible.</b>", "window=donatorpanel")
 	else
 		var/datum/donator/D = donators[ckey]
 		D.show()

@@ -78,7 +78,7 @@
 
 	dat += "</b></center>"
 
-	user << browse(dat, "window=arcade")
+	user << browse_html(dat, "window=arcade")
 	onclose(user, "arcade")
 	return
 

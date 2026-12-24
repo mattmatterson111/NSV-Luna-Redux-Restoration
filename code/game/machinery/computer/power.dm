@@ -112,7 +112,7 @@
 
 		t += "</FONT></PRE></TT>"
 
-	user << browse(t, "window=powcomp;size=420x900")
+	user << browse_html(t, "window=powcomp;size=420x900")
 	onclose(user, "powcomp")
 
 

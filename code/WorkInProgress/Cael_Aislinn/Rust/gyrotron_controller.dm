@@ -84,5 +84,5 @@
 		t += "</table>"
 		*/
 		t += "<A href='?src=\ref[src];close=1'>Close</A><BR>"
-		user << browse(t, "window=gyrotron_controller;size=500x400")
+		user << browse_html(t, "window=gyrotron_controller;size=500x400")
 		user.machine = src

@@ -429,7 +429,7 @@
 		t += text("Turrets [] - <A href='?src=\ref[];toggleOn=1'>[]?</a><br>\n", src.enabled?"activated":"deactivated", src, src.enabled?"Disable":"Enable")
 		t += text("Currently set for [] - <A href='?src=\ref[];toggleLethal=1'>Change to []?</a><br>\n", src.lethal?"lethal":"stun repeatedly", src,  src.lethal?"Stun repeatedly":"Lethal")
 
-	user << browse(t, "window=turretid")
+	user << browse_html(t, "window=turretid")
 	onclose(user, "turretid")
 
 /obj/machinery/turretid/Topic(href, href_list)
@@ -535,7 +535,7 @@
 		dat += {"<b>Ammo: </b>[max(0, projectiles)]<br>
 					</body>
 					</html>"}
-		user << browse(dat, "window=turret")
+		user << browse_html(dat, "window=turret")
 		onclose(user, "turret")
 		return
 

@@ -145,7 +145,7 @@ var/datum/paiController/paiController			// Global handler for pAI candidates
 		<a href='byond://?src=\ref[src];option=save;new=1;candidate=\ref[candidate]'>Save Personality</a><br>
 		<a href='byond://?src=\ref[src];option=load;new=1;candidate=\ref[candidate]'>Load Personality</a><br>"}
 
-		M << browse(dat, "window=paiRecruit")
+		M << browse_html(dat, "window=paiRecruit")
 
 	proc/findPAI(var/obj/item/device/paicard/p, var/mob/user)
 		requestRecruits()
@@ -191,7 +191,7 @@ var/datum/paiController/paiController			// Global handler for pAI candidates
 
 		dat += "</table>"
 
-		user << browse(dat, "window=findPai")
+		user << browse_html(dat, "window=findPai")
 
 	proc/requestRecruits()
 		for(var/mob/dead/observer/O in player_list)
