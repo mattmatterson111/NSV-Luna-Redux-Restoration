@@ -287,7 +287,7 @@ var/global/list/obj/item/device/pda/PDAs = list()
 		user.AddLuminosity(f_lum)
 
 /obj/item/device/pda/dropped(mob/user)
-	if(fon)
+	if(fon && !ul_Luminosity(src))
 		user.AddLuminosity(-f_lum)
 		SetLuminosity(f_lum)
 
@@ -1270,7 +1270,8 @@ var/global/list/obj/item/device/pda/PDAs = list()
 
 /obj/item/device/pda/on_enter_storage()
 	if(fon)
-		usr.AddLuminosity(-f_lum)
+		if(ul_Luminosity(src))	SetLuminosity(0)	//came straight off the floor
+		else	usr.AddLuminosity(-f_lum)
 		fon = 0
 	..()
 	return

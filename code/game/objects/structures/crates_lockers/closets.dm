@@ -195,9 +195,7 @@
 			return
 		if(isrobot(user))
 			return
-		usr.drop_item()
-		if(W)
-			W.loc = src.loc
+		usr.drop_item(src)
 	else if(istype(W, /obj/item/stack/packageWrap))
 		return
 	else if(istype(W, /obj/item/weapon/weldingtool))

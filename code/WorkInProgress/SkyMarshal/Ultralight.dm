@@ -46,25 +46,30 @@ atom/var/LuminosityGreen = 0
 atom/var/LuminosityBlue = 0
 
 atom/var/ul_Extinguished = UL_I_ONZERO
+atom/var/tmp/list/ul_LitTurfs //falloff for every turf we currently light extinguishing removes what we added
 
 atom/proc/SetLuminosity(var/Red, var/Green = Red, var/Blue = Red)
 
-	if(LuminosityRed == min(Red, ul_TopLuminosity) && LuminosityGreen == min(Green, ul_TopLuminosity) && LuminosityBlue == min(Blue, ul_TopLuminosity))
+	Red = min(max(Red, 0), ul_TopLuminosity)
+	Green = min(max(Green, 0), ul_TopLuminosity)
+	Blue = min(max(Blue, 0), ul_TopLuminosity)
+
+	if(LuminosityRed == Red && LuminosityGreen == Green && LuminosityBlue == Blue)
 		return //No point doing all that work if it won't have any effect anyways...
 
 	if (ul_Extinguished == UL_I_EXTINGUISHED)
-		LuminosityRed = min(Red,ul_TopLuminosity)
-		LuminosityGreen = min(Green,ul_TopLuminosity)
-		LuminosityBlue = min(Blue,ul_TopLuminosity)
+		LuminosityRed = Red
+		LuminosityGreen = Green
+		LuminosityBlue = Blue
 
 		return
 
 	if (ul_IsLuminous(src))
 		ul_Extinguish()
 
-	LuminosityRed = min(Red,ul_TopLuminosity)
-	LuminosityGreen = min(Green,ul_TopLuminosity)
-	LuminosityBlue = min(Blue,ul_TopLuminosity)
+	LuminosityRed = Red
+	LuminosityGreen = Green
+	LuminosityBlue = Blue
 
 	ul_Extinguished = UL_I_ONZERO
 
@@ -92,6 +97,7 @@ atom/proc/ul_Illuminate()
 	ul_Extinguished = UL_I_LIT
 
 	luminosity = ul_Luminosity(src)
+	ul_LitTurfs = list()
 
 	for(var/turf/Affected in view(luminosity, src))
 		var/Falloff = src.ul_FalloffAmount(Affected)
@@ -101,6 +107,7 @@ atom/proc/ul_Illuminate()
 		var/DeltaBlue = LuminosityBlue - Falloff
 
 		if(DeltaRed > 0 || DeltaGreen > 0 || DeltaBlue > 0)
+			ul_LitTurfs[Affected] = Falloff
 
 			if(DeltaRed > 0)
 				if(!Affected.MaxRed)
@@ -135,9 +142,9 @@ atom/proc/ul_Extinguish()
 
 	ul_Extinguished = UL_I_EXTINGUISHED
 
-	for(var/turf/Affected in view(ul_Luminosity(src), src))
+	for(var/turf/Affected in ul_LitTurfs)
 
-		var/Falloff = ul_FalloffAmount(Affected)
+		var/Falloff = ul_LitTurfs[Affected]
 
 		var/DeltaRed = LuminosityRed - Falloff
 		var/DeltaGreen = LuminosityGreen - Falloff
@@ -174,6 +181,7 @@ atom/proc/ul_Extinguish()
 			#endif
 
 	luminosity = 0
+	ul_LitTurfs = null
 
 	return
 

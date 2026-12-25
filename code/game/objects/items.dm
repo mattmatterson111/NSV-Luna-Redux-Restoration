@@ -212,6 +212,7 @@
 /obj/item/proc/moved(mob/user as mob, old_loc as turf)
 	return
 
+// can be called twice for one drop (human u_equip() calls it, and so do most of its callers), so overrides must tolerate that
 /obj/item/proc/dropped(mob/user as mob)
 	return
 

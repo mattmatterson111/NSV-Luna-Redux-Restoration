@@ -31,13 +31,14 @@
 			SetLuminosity(0)
 
 	dropped(mob/user)
-		if(on)
+		if(on && !ul_Luminosity(src))
 			user.AddLuminosity(-brightness_on,-brightness_on,-(brightness_on - 1))
 			SetLuminosity(brightness_on,brightness_on,(brightness_on - 1))
 
 	on_enter_storage()
 		if(on)
-			usr.AddLuminosity(-brightness_on,-brightness_on,-(brightness_on - 1))
+			if(ul_Luminosity(src))	SetLuminosity(0)	//came straight off the floor
+			else	usr.AddLuminosity(-brightness_on,-brightness_on,-(brightness_on - 1))
 			on = 0
 			icon_state = "hardhat[on]_[item_color]"
 			item_state = "hardhat[on]_[item_color]"

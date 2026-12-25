@@ -48,7 +48,8 @@
 /obj/item/device/flashlight/on_enter_storage()
 	if(on)
 		icon_state = initial(icon_state)
-		usr.AddLuminosity(-brightness_red, -brightness_green, -brightness_blue)
+		if(ul_Luminosity(src))	SetLuminosity(0)	//came straight off the floor
+		else	usr.AddLuminosity(-brightness_red, -brightness_green, -brightness_blue)
 		on = 0
 	..()
 	return
@@ -113,7 +114,7 @@
 
 
 /obj/item/device/flashlight/dropped(mob/user)
-	if(on)
+	if(on && !ul_Luminosity(src))
 		user.AddLuminosity(-brightness_red, -brightness_green, -brightness_blue)
 		src.SetLuminosity(brightness_red, brightness_green, brightness_blue)
 

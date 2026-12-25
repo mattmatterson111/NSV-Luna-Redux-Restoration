@@ -82,7 +82,7 @@
 
 
 /obj/item/weapon/flame/candle/dropped(mob/user)
-	if(lit)
+	if(lit && !ul_Luminosity(src))
 		user.AddLuminosity(-2,-1,0)
 		SetLuminosity(2,1,0)
 
@@ -90,6 +90,7 @@
 	if(lit)
 		lit = 0
 		update_icon()
-		usr.AddLuminosity(-2,-1,0)
+		if(ul_Luminosity(src))	SetLuminosity(0)	//came straight off the floor
+		else	usr.AddLuminosity(-2,-1,0)
 	..()
 	return

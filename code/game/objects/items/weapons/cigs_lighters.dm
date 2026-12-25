@@ -442,7 +442,7 @@ CIGARETTE PACKETS ARE IN FANCY.DM
 
 
 /obj/item/weapon/flame/lighter/dropped(mob/user)
-	if(lit)
+	if(lit && !ul_Luminosity(src))
 		user.AddLuminosity(-2,-1,0)
 		SetLuminosity(2,1,0)
 	return

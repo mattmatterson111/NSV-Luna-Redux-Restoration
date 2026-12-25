@@ -37,13 +37,14 @@
 			SetLuminosity(0)
 
 	dropped(mob/user)
-		if(on)
+		if(on && !ul_Luminosity(src))
 			user.SetLuminosity(user.LuminosityRed - brightness_on, user.LuminosityGreen - (brightness_on - 1), user.LuminosityBlue)
 			SetLuminosity(brightness_on, brightness_on - 1, 0)
 
 	on_enter_storage()
 		if(on)
-			usr.SetLuminosity(usr.LuminosityRed - brightness_on, usr.LuminosityGreen - (brightness_on - 1), usr.LuminosityBlue)
+			if(ul_Luminosity(src))	SetLuminosity(0)	//came straight off the floor
+			else	usr.SetLuminosity(usr.LuminosityRed - brightness_on, usr.LuminosityGreen - (brightness_on - 1), usr.LuminosityBlue)
 			on = 0
 			icon_state = "rig[on]-[item_color]"
 			item_state = "rig[on]-[item_color]"
